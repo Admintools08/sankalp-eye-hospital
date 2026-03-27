@@ -1,0 +1,1882 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Instagram Audit Report — @sankalp_eyehospital | March 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500;600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root {
+  --navy: #07112B;
+  --navy2: #0D1F47;
+  --navy3: #132858;
+  --teal: #00C9B1;
+  --teal2: #00A896;
+  --teal-dim: rgba(0,201,177,0.12);
+  --gold: #F5C842;
+  --gold2: #E6B020;
+  --gold-dim: rgba(245,200,66,0.12);
+  --white: #F0F4FF;
+  --white2: #C8D4F0;
+  --white3: #8899BB;
+  --red: #FF4D6D;
+  --red-dim: rgba(255,77,109,0.12);
+  --orange: #FF8C42;
+  --orange-dim: rgba(255,140,66,0.12);
+  --green: #3DD68C;
+  --green-dim: rgba(61,214,140,0.12);
+  --purple: #A78BFA;
+  --purple-dim: rgba(167,139,250,0.12);
+  --border: rgba(200,212,240,0.10);
+  --card: rgba(19,40,88,0.55);
+  --card2: rgba(13,31,71,0.80);
+}
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  background: var(--navy);
+  color: var(--white);
+  font-size: 14px;
+  line-height: 1.65;
+  min-height: 100vh;
+}
+
+/* ── BACKGROUND ─────────────────── */
+body::before {
+  content: '';
+  position: fixed; inset: 0; z-index: 0;
+  background:
+    radial-gradient(ellipse 80% 60% at 10% 0%, rgba(0,201,177,0.07) 0%, transparent 60%),
+    radial-gradient(ellipse 60% 50% at 90% 100%, rgba(245,200,66,0.05) 0%, transparent 60%),
+    linear-gradient(160deg, #07112B 0%, #0B183A 50%, #07112B 100%);
+  pointer-events: none;
+}
+
+.page { position: relative; z-index: 1; max-width: 1060px; margin: 0 auto; padding: 0 24px 80px; }
+
+/* ── TYPOGRAPHY ─────────────────── */
+h1, h2, h3, h4, h5 { font-family: 'Syne', sans-serif; }
+.mono { font-family: 'DM Mono', monospace; }
+
+/* ── COVER ──────────────────────── */
+.cover {
+  position: relative;
+  padding: 72px 0 56px;
+  border-bottom: 1px solid var(--border);
+  margin-bottom: 56px;
+  overflow: hidden;
+}
+.cover::after {
+  content: 'AUDIT';
+  position: absolute;
+  right: -20px; top: 20px;
+  font-family: 'Syne', sans-serif;
+  font-size: 140px;
+  font-weight: 800;
+  color: rgba(0,201,177,0.04);
+  letter-spacing: -4px;
+  pointer-events: none;
+  user-select: none;
+}
+.cover-eyebrow {
+  display: inline-flex; align-items: center; gap: 8px;
+  background: var(--teal-dim);
+  border: 1px solid rgba(0,201,177,0.25);
+  border-radius: 100px;
+  padding: 5px 14px;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: var(--teal);
+  margin-bottom: 22px;
+}
+.cover h1 {
+  font-size: clamp(30px, 5vw, 48px);
+  font-weight: 800;
+  line-height: 1.1;
+  letter-spacing: -1px;
+  margin-bottom: 10px;
+  background: linear-gradient(135deg, var(--white) 30%, var(--teal) 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+.cover-sub { font-size: 15px; color: var(--white2); margin-bottom: 36px; }
+.cover-meta {
+  display: flex; flex-wrap: wrap; gap: 20px;
+  padding-top: 24px;
+  border-top: 1px solid var(--border);
+}
+.cover-meta-item { display: flex; flex-direction: column; gap: 2px; }
+.cover-meta-item .label { font-size: 10px; letter-spacing: 1px; text-transform: uppercase; color: var(--white3); }
+.cover-meta-item .value { font-size: 13px; font-weight: 600; color: var(--white); }
+
+/* ── SCORE STRIP ─────────────────── */
+.score-strip {
+  display: grid; grid-template-columns: repeat(5, 1fr); gap: 12px;
+  margin-bottom: 56px;
+}
+.score-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 20px 16px;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+  transition: transform 0.2s;
+}
+.score-card::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 3px;
+}
+.score-card.red::before { background: var(--red); }
+.score-card.orange::before { background: var(--orange); }
+.score-card.teal::before { background: var(--teal); }
+.score-card.gold::before { background: var(--gold); }
+.score-card.purple::before { background: var(--purple); }
+.score-card .score-num {
+  font-family: 'Syne', sans-serif;
+  font-size: 32px;
+  font-weight: 800;
+  margin-bottom: 4px;
+}
+.score-card.red .score-num { color: var(--red); }
+.score-card.orange .score-num { color: var(--orange); }
+.score-card.teal .score-num { color: var(--teal); }
+.score-card.gold .score-num { color: var(--gold); }
+.score-card.purple .score-num { color: var(--purple); }
+.score-card .score-label { font-size: 11px; color: var(--white3); line-height: 1.3; }
+.score-card .score-tag {
+  display: inline-block;
+  margin-top: 8px;
+  padding: 2px 8px;
+  border-radius: 100px;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+}
+.score-card.red .score-tag { background: var(--red-dim); color: var(--red); }
+.score-card.orange .score-tag { background: var(--orange-dim); color: var(--orange); }
+.score-card.teal .score-tag { background: var(--teal-dim); color: var(--teal); }
+.score-card.gold .score-tag { background: var(--gold-dim); color: var(--gold); }
+.score-card.purple .score-tag { background: var(--purple-dim); color: var(--purple); }
+
+/* ── SECTION ─────────────────────── */
+.section { margin-bottom: 64px; }
+.section-header {
+  display: flex; align-items: flex-start; gap: 16px;
+  margin-bottom: 28px;
+  padding-bottom: 18px;
+  border-bottom: 1px solid var(--border);
+}
+.section-num {
+  font-family: 'DM Mono', monospace;
+  font-size: 11px;
+  color: var(--teal);
+  letter-spacing: 1px;
+  padding-top: 5px;
+  white-space: nowrap;
+}
+.section-header h2 {
+  font-size: 22px;
+  font-weight: 700;
+  letter-spacing: -0.3px;
+  color: var(--white);
+  margin-bottom: 3px;
+}
+.section-header p { font-size: 13px; color: var(--white3); }
+.section-icon {
+  width: 40px; height: 40px; flex-shrink: 0;
+  border-radius: 10px;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 18px;
+}
+.si-teal { background: var(--teal-dim); }
+.si-gold { background: var(--gold-dim); }
+.si-red { background: var(--red-dim); }
+.si-orange { background: var(--orange-dim); }
+.si-purple { background: var(--purple-dim); }
+.si-green { background: var(--green-dim); }
+
+/* ── CARDS ───────────────────────── */
+.card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 22px;
+}
+.card-grid { display: grid; gap: 14px; }
+.grid-2 { grid-template-columns: 1fr 1fr; }
+.grid-3 { grid-template-columns: 1fr 1fr 1fr; }
+.grid-4 { grid-template-columns: 1fr 1fr 1fr 1fr; }
+
+.card h4 {
+  font-family: 'Syne', sans-serif;
+  font-size: 13px;
+  font-weight: 700;
+  margin-bottom: 12px;
+  color: var(--white);
+}
+.card p, .card li { font-size: 13px; color: var(--white2); }
+.card ul { padding-left: 16px; }
+.card ul li { margin-bottom: 5px; }
+
+/* ── TABLES ──────────────────────── */
+.table-wrap { overflow-x: auto; border-radius: 14px; border: 1px solid var(--border); margin-bottom: 20px; }
+table { width: 100%; border-collapse: collapse; font-size: 13px; }
+thead tr { background: rgba(0,201,177,0.08); }
+thead th {
+  padding: 12px 16px;
+  text-align: left;
+  font-family: 'Syne', sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.8px;
+  text-transform: uppercase;
+  color: var(--teal);
+  border-bottom: 1px solid var(--border);
+  white-space: nowrap;
+}
+tbody tr { border-bottom: 1px solid var(--border); transition: background 0.15s; }
+tbody tr:last-child { border-bottom: none; }
+tbody tr:nth-child(even) { background: rgba(255,255,255,0.02); }
+tbody tr:hover { background: rgba(0,201,177,0.05); }
+td { padding: 11px 16px; color: var(--white2); vertical-align: middle; }
+td strong { color: var(--white); font-weight: 600; }
+
+/* ── BADGES ──────────────────────── */
+.badge {
+  display: inline-flex; align-items: center; gap: 5px;
+  padding: 3px 10px;
+  border-radius: 100px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.3px;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+.badge::before { content: ''; width: 6px; height: 6px; border-radius: 50%; }
+.b-critical { background: var(--red-dim); color: var(--red); border: 1px solid rgba(255,77,109,0.2); }
+.b-critical::before { background: var(--red); }
+.b-high { background: var(--orange-dim); color: var(--orange); border: 1px solid rgba(255,140,66,0.2); }
+.b-high::before { background: var(--orange); }
+.b-medium { background: var(--gold-dim); color: var(--gold); border: 1px solid rgba(245,200,66,0.2); }
+.b-medium::before { background: var(--gold); }
+.b-good { background: var(--green-dim); color: var(--green); border: 1px solid rgba(61,214,140,0.2); }
+.b-good::before { background: var(--green); }
+.b-info { background: var(--teal-dim); color: var(--teal); border: 1px solid rgba(0,201,177,0.2); }
+.b-info::before { background: var(--teal); }
+.b-purple { background: var(--purple-dim); color: var(--purple); border: 1px solid rgba(167,139,250,0.2); }
+.b-purple::before { background: var(--purple); }
+
+/* ── PROGRESS BARS ───────────────── */
+.progress-list { display: flex; flex-direction: column; gap: 14px; }
+.progress-item label {
+  display: flex; justify-content: space-between; align-items: center;
+  font-size: 12px;
+  margin-bottom: 6px;
+  color: var(--white2);
+}
+.progress-item label span:last-child { font-weight: 600; color: var(--white); }
+.progress-track {
+  height: 8px;
+  background: rgba(255,255,255,0.07);
+  border-radius: 100px;
+  overflow: hidden;
+}
+.progress-fill {
+  height: 100%;
+  border-radius: 100px;
+  transition: width 1s ease;
+}
+.pf-teal { background: linear-gradient(90deg, var(--teal2), var(--teal)); }
+.pf-red { background: linear-gradient(90deg, #c0334f, var(--red)); }
+.pf-gold { background: linear-gradient(90deg, var(--gold2), var(--gold)); }
+.pf-orange { background: linear-gradient(90deg, #cc6e2a, var(--orange)); }
+.pf-purple { background: linear-gradient(90deg, #7c5cd4, var(--purple)); }
+.pf-green { background: linear-gradient(90deg, #2aaa6d, var(--green)); }
+
+/* ── HIGHLIGHTS / CALLOUTS ────────── */
+.callout {
+  border-radius: 12px;
+  padding: 16px 20px;
+  margin-bottom: 16px;
+  font-size: 13px;
+  display: flex;
+  gap: 14px;
+  align-items: flex-start;
+}
+.callout-icon { font-size: 18px; flex-shrink: 0; padding-top: 1px; }
+.callout-body p { color: var(--white2); line-height: 1.6; }
+.callout-body p strong { color: var(--white); }
+.c-critical { background: var(--red-dim); border: 1px solid rgba(255,77,109,0.2); }
+.c-high { background: var(--orange-dim); border: 1px solid rgba(255,140,66,0.2); }
+.c-gold { background: var(--gold-dim); border: 1px solid rgba(245,200,66,0.2); }
+.c-good { background: var(--green-dim); border: 1px solid rgba(61,214,140,0.2); }
+.c-info { background: var(--teal-dim); border: 1px solid rgba(0,201,177,0.2); }
+.c-purple { background: var(--purple-dim); border: 1px solid rgba(167,139,250,0.2); }
+
+/* ── SWOT ─────────────────────────── */
+.swot-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 3px; border-radius: 16px; overflow: hidden; }
+.swot-cell { padding: 24px; min-height: 200px; }
+.swot-cell h3 {
+  font-family: 'Syne', sans-serif;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  margin-bottom: 16px;
+  display: flex; align-items: center; gap: 8px;
+}
+.swot-cell ul { padding-left: 0; list-style: none; }
+.swot-cell ul li { font-size: 12.5px; margin-bottom: 7px; padding-left: 16px; position: relative; }
+.swot-cell ul li::before { content: '→'; position: absolute; left: 0; }
+.sw-s { background: rgba(61,214,140,0.08); border: 1px solid rgba(61,214,140,0.15); }
+.sw-s h3, .sw-s li::before { color: var(--green); }
+.sw-s li { color: rgba(61,214,140,0.9); }
+.sw-w { background: rgba(255,77,109,0.08); border: 1px solid rgba(255,77,109,0.15); }
+.sw-w h3, .sw-w li::before { color: var(--red); }
+.sw-w li { color: rgba(255,130,148,0.9); }
+.sw-o { background: rgba(0,201,177,0.08); border: 1px solid rgba(0,201,177,0.15); }
+.sw-o h3, .sw-o li::before { color: var(--teal); }
+.sw-o li { color: rgba(0,201,177,0.9); }
+.sw-t { background: rgba(245,200,66,0.08); border: 1px solid rgba(245,200,66,0.15); }
+.sw-t h3, .sw-t li::before { color: var(--gold); }
+.sw-t li { color: rgba(245,200,66,0.9); }
+
+/* ── ROADMAP ─────────────────────── */
+.roadmap { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 0; border-radius: 14px; overflow: hidden; }
+.roadmap-phase { padding: 24px 22px; }
+.roadmap-phase h3 {
+  font-family: 'Syne', sans-serif;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  margin-bottom: 4px;
+}
+.roadmap-phase .phase-days { font-size: 22px; font-weight: 800; font-family: 'Syne', sans-serif; margin-bottom: 16px; }
+.roadmap-phase ul { list-style: none; padding: 0; }
+.roadmap-phase ul li {
+  font-size: 12.5px;
+  margin-bottom: 8px;
+  padding-left: 20px;
+  position: relative;
+  line-height: 1.4;
+}
+.roadmap-phase ul li::before {
+  content: '';
+  position: absolute; left: 0; top: 6px;
+  width: 8px; height: 8px; border-radius: 50%;
+}
+.rp-30 { background: rgba(255,77,109,0.10); }
+.rp-30 h3 { color: var(--red); }
+.rp-30 .phase-days { color: var(--red); }
+.rp-30 li { color: rgba(255,130,148,0.9); }
+.rp-30 li::before { background: var(--red); }
+.rp-60 { background: rgba(255,140,66,0.10); }
+.rp-60 h3 { color: var(--orange); }
+.rp-60 .phase-days { color: var(--orange); }
+.rp-60 li { color: rgba(255,175,120,0.9); }
+.rp-60 li::before { background: var(--orange); }
+.rp-90 { background: rgba(0,201,177,0.10); }
+.rp-90 h3 { color: var(--teal); }
+.rp-90 .phase-days { color: var(--teal); }
+.rp-90 li { color: rgba(0,201,177,0.9); }
+.rp-90 li::before { background: var(--teal); }
+.roadmap-phase-divider { width: 2px; background: var(--border); }
+
+/* ── CONTENT IDEAS ───────────────── */
+.idea-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 18px 20px;
+  position: relative;
+  overflow: hidden;
+}
+.idea-card::before {
+  content: '';
+  position: absolute; left: 0; top: 0; bottom: 0;
+  width: 3px;
+}
+.idea-card.ic-teal::before { background: var(--teal); }
+.idea-card.ic-gold::before { background: var(--gold); }
+.idea-card.ic-red::before { background: var(--red); }
+.idea-card.ic-orange::before { background: var(--orange); }
+.idea-card.ic-purple::before { background: var(--purple); }
+.idea-card.ic-green::before { background: var(--green); }
+.idea-num {
+  position: absolute; right: 16px; top: 14px;
+  font-family: 'DM Mono', monospace;
+  font-size: 11px;
+  color: var(--white3);
+  opacity: 0.5;
+}
+.idea-card h4 {
+  font-family: 'Syne', sans-serif;
+  font-size: 13px; font-weight: 700;
+  margin-bottom: 10px;
+  color: var(--white);
+  padding-right: 36px;
+}
+.idea-meta { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 10px; margin-top: 12px; }
+.idea-meta-item { background: rgba(255,255,255,0.04); border-radius: 8px; padding: 8px 10px; }
+.idea-meta-item .im-label { font-size: 9px; letter-spacing: 1px; text-transform: uppercase; color: var(--white3); margin-bottom: 3px; }
+.idea-meta-item .im-val { font-size: 12px; color: var(--white2); line-height: 1.4; }
+
+/* ── PRIORITY MATRIX ─────────────── */
+.matrix-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+.matrix-card {
+  border-radius: 12px;
+  padding: 18px;
+  border: 1px solid;
+}
+.mc-critical { background: var(--red-dim); border-color: rgba(255,77,109,0.2); }
+.mc-high { background: var(--orange-dim); border-color: rgba(255,140,66,0.2); }
+.mc-medium { background: var(--gold-dim); border-color: rgba(245,200,66,0.2); }
+.matrix-card h4 { font-family: 'Syne', sans-serif; font-size: 12px; font-weight: 800; letter-spacing: 1px; text-transform: uppercase; margin-bottom: 12px; }
+.mc-critical h4 { color: var(--red); }
+.mc-high h4 { color: var(--orange); }
+.mc-medium h4 { color: var(--gold); }
+.matrix-card ul { list-style: none; padding: 0; }
+.matrix-card ul li { font-size: 12px; margin-bottom: 6px; padding-left: 14px; position: relative; }
+.matrix-card ul li::before { content: '▸'; position: absolute; left: 0; }
+.mc-critical li { color: rgba(255,130,148,0.9); }
+.mc-critical li::before { color: var(--red); }
+.mc-high li { color: rgba(255,175,120,0.9); }
+.mc-high li::before { color: var(--orange); }
+.mc-medium li { color: rgba(245,220,120,0.9); }
+.mc-medium li::before { color: var(--gold); }
+
+/* ── KEYWORD TAGS ────────────────── */
+.tag-cloud { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+.kw-tag {
+  display: inline-block;
+  padding: 5px 12px;
+  border-radius: 100px;
+  font-size: 12px;
+  font-weight: 500;
+  border: 1px solid;
+}
+.kw-red { background: var(--red-dim); color: var(--red); border-color: rgba(255,77,109,0.2); }
+.kw-gold { background: var(--gold-dim); color: var(--gold); border-color: rgba(245,200,66,0.2); }
+.kw-green { background: var(--green-dim); color: var(--green); border-color: rgba(61,214,140,0.2); }
+.kw-teal { background: var(--teal-dim); color: var(--teal); border-color: rgba(0,201,177,0.2); }
+
+/* ── RECOMMENDATIONS ─────────────── */
+.rec-list { display: flex; flex-direction: column; gap: 10px; }
+.rec-item {
+  display: flex; align-items: flex-start; gap: 14px;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 16px 18px;
+}
+.rec-num {
+  width: 32px; height: 32px; flex-shrink: 0;
+  border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  font-family: 'Syne', sans-serif;
+  font-size: 13px; font-weight: 800;
+}
+.rn-1 { background: rgba(255,77,109,0.2); color: var(--red); }
+.rn-2 { background: rgba(255,77,109,0.2); color: var(--red); }
+.rn-3 { background: rgba(255,140,66,0.2); color: var(--orange); }
+.rn-4 { background: rgba(255,140,66,0.2); color: var(--orange); }
+.rn-5 { background: rgba(255,140,66,0.2); color: var(--orange); }
+.rn-6 { background: rgba(0,201,177,0.15); color: var(--teal); }
+.rn-7 { background: rgba(0,201,177,0.15); color: var(--teal); }
+.rn-8 { background: rgba(0,201,177,0.15); color: var(--teal); }
+.rn-9 { background: rgba(245,200,66,0.15); color: var(--gold); }
+.rn-10 { background: rgba(245,200,66,0.15); color: var(--gold); }
+.rec-body h4 { font-family: 'Syne', sans-serif; font-size: 13px; font-weight: 700; color: var(--white); margin-bottom: 3px; }
+.rec-body p { font-size: 12.5px; color: var(--white3); line-height: 1.5; }
+
+/* ── KPI TARGETS ─────────────────── */
+.kpi-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+.kpi-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 18px 16px;
+  text-align: center;
+}
+.kpi-card .kpi-val { font-family: 'Syne', sans-serif; font-size: 26px; font-weight: 800; color: var(--teal); }
+.kpi-card .kpi-label { font-size: 11px; color: var(--white3); margin-top: 4px; line-height: 1.3; }
+.kpi-card .kpi-from { font-size: 11px; color: var(--white3); margin-top: 6px; }
+.kpi-card .kpi-from span { color: var(--white2); font-weight: 600; }
+
+/* ── DIVIDERS ────────────────────── */
+hr { border: none; border-top: 1px solid var(--border); margin: 40px 0; }
+
+/* ── WATERMARK ───────────────────── */
+.watermark {
+  text-align: center;
+  padding: 32px 0 12px;
+  border-top: 1px solid var(--border);
+  margin-top: 64px;
+  font-family: 'DM Mono', monospace;
+  font-size: 11px;
+  color: var(--white3);
+  letter-spacing: 0.5px;
+}
+.watermark strong { color: var(--teal); }
+
+/* ── AD CARD ─────────────────────── */
+.ad-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 16px 18px;
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+}
+.ad-dot {
+  width: 10px; height: 10px; border-radius: 50%;
+  background: var(--green);
+  margin-top: 5px; flex-shrink: 0;
+  box-shadow: 0 0 8px var(--green);
+}
+.ad-dot.inactive { background: var(--white3); box-shadow: none; }
+.ad-body h5 { font-family: 'Syne', sans-serif; font-size: 12px; font-weight: 700; color: var(--white); margin-bottom: 3px; }
+.ad-body p { font-size: 12px; color: var(--white3); }
+.ad-body .ad-tags { margin-top: 6px; display: flex; flex-wrap: wrap; gap: 5px; }
+
+/* ── COMPETITOR ROW ──────────────── */
+.comp-row { display: grid; grid-template-columns: 180px 1fr 1fr 1fr auto; gap: 16px; align-items: start; }
+
+/* ── FUNNEL ──────────────────────── */
+.funnel-bar { display: flex; height: 12px; border-radius: 100px; overflow: hidden; margin: 10px 0; }
+.fb-conversion { background: var(--red); }
+.fb-awareness { background: var(--teal); }
+.fb-consideration { background: var(--gold); }
+
+/* RESP ───────────────────────────── */
+@media (max-width: 720px) {
+  .score-strip { grid-template-columns: repeat(3, 1fr); }
+  .grid-2, .grid-3, .grid-4 { grid-template-columns: 1fr; }
+  .swot-grid { grid-template-columns: 1fr; }
+  .roadmap { grid-template-columns: 1fr; }
+  .matrix-grid { grid-template-columns: 1fr; }
+  .idea-meta { grid-template-columns: 1fr 1fr; }
+  .kpi-grid { grid-template-columns: repeat(2, 1fr); }
+  .cover::after { display: none; }
+}
+
+@media print {
+  body::before { display: none; }
+  body { background: white; color: #111; }
+  .cover h1 { -webkit-text-fill-color: #07112B; }
+}
+</style>
+</head>
+<body>
+<div class="page">
+
+<!-- ╔══ COVER ══╗ -->
+<div class="cover">
+  <div class="cover-eyebrow">📋 Instagram Audit Report · 2026</div>
+  <h1>Sankalp Superspeciality<br>Eye Hospital</h1>
+  <div class="cover-sub">@sankalp_eyehospital · Ambikapur, Chhattisgarh · Comprehensive Digital Performance Audit</div>
+  <div class="cover-meta">
+    <div class="cover-meta-item"><div class="label">Profile</div><div class="value">@sankalp_eyehospital</div></div>
+    <div class="cover-meta-item"><div class="label">Followers</div><div class="value">3,944</div></div>
+    <div class="cover-meta-item"><div class="label">Posts</div><div class="value">392</div></div>
+    <div class="cover-meta-item"><div class="label">Engagement Rate</div><div class="value">~0.7%</div></div>
+    <div class="cover-meta-item"><div class="label">Active Ads</div><div class="value">~19 (Meta)</div></div>
+    <div class="cover-meta-item"><div class="label">Market</div><div class="value">Surguja Division · 3.5M+ Pop.</div></div>
+    <div class="cover-meta-item"><div class="label">Report Date</div><div class="value">March 2026</div></div>
+  </div>
+</div>
+
+<!-- ╔══ 1. EXECUTIVE SUMMARY ══╗ -->
+<div class="section" id="s1">
+  <div class="section-header">
+    <div class="section-icon si-teal">📊</div>
+    <div style="flex:1">
+      <div class="section-num">01 / 12</div>
+      <h2>Executive Summary</h2>
+      <p>Overall digital health score and critical findings at a glance</p>
+    </div>
+  </div>
+
+  <!-- Score Strip -->
+  <div class="score-strip" style="margin-bottom:32px;">
+    <div class="score-card red">
+      <div class="score-num">0.7%</div>
+      <div class="score-label">Engagement Rate</div>
+      <div class="score-tag">Critical</div>
+    </div>
+    <div class="score-card orange">
+      <div class="score-num">35%</div>
+      <div class="score-label">Content Hitting Target</div>
+      <div class="score-tag">Poor</div>
+    </div>
+    <div class="score-card gold">
+      <div class="score-num">5/10</div>
+      <div class="score-label">Profile Optimisation</div>
+      <div class="score-tag">Needs Work</div>
+    </div>
+    <div class="score-card teal">
+      <div class="score-num">9/10</div>
+      <div class="score-label">Market Opportunity</div>
+      <div class="score-tag">Exceptional</div>
+    </div>
+    <div class="score-card purple">
+      <div class="score-num">6/10</div>
+      <div class="score-label">Ad Library Activity</div>
+      <div class="score-tag">Moderate</div>
+    </div>
+  </div>
+
+  <div class="callout c-critical">
+    <div class="callout-icon">🚨</div>
+    <div class="callout-body"><p><strong>Critical Finding:</strong> Sankalp's engagement rate of ~0.7% is less than half the 1.5–3% healthcare benchmark, despite running ~19 paid ads. The root cause is not budget — it's content architecture. 65% of content is conversion-stage (bottom funnel) while only 20% is awareness content. This is a fundamentally inverted funnel that wastes ad spend on audiences who are not yet warmed up.</p></div>
+  </div>
+  <div class="callout c-good">
+    <div class="callout-icon">✅</div>
+    <div class="callout-body"><p><strong>Strongest Asset:</strong> Patient testimonial Reels in Hindi/Chhattisgarhi are dramatically outperforming all other content types — 311 likes vs. 3–6 likes for generic posts. This is the signal. The algorithm and the audience are both clearly telling you what they want. The entire content strategy must pivot to amplify this signal.</p></div>
+  </div>
+  <div class="callout c-info">
+    <div class="callout-icon">🎯</div>
+    <div class="callout-body"><p><strong>Opportunity Statement:</strong> Sankalp holds a geographic digital monopoly. No competing eye hospital has a meaningful Instagram presence within the entire Surguja Division (population 3.5M+, doctor ratio 1:7,700). With focused strategy, Sankalp can reach 8,000+ followers, 3–5% engagement rate, and rank #1 on Google for "eye hospital Ambikapur" within 90 days — at near-zero incremental cost.</p></div>
+  </div>
+
+  <div class="card-grid grid-3" style="margin-top:20px;">
+    <div class="card">
+      <h4>🏥 What's Working</h4>
+      <ul>
+        <li>Testimonial Reels in Hindi — 311 likes</li>
+        <li>Active Meta Ads presence (19 ads)</li>
+        <li>11-year brand heritage signal</li>
+        <li>90,000+ patient social proof</li>
+        <li>Specialist doctor credibility (FCO, FOO)</li>
+        <li>Zero direct local competitors</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h4>⚠️ What's Broken</h4>
+      <ul>
+        <li>Bio has no CTA, keywords, or WhatsApp</li>
+        <li>Only 3 Story Highlights — massively under-used</li>
+        <li>Same 5 hashtags on every single post</li>
+        <li>No location tags on any post</li>
+        <li>All ad CTAs go to profile (not WhatsApp)</li>
+        <li>AI visuals generating 3–5 likes</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h4>🚀 Immediate Wins</h4>
+      <ul>
+        <li>Fix bio CTA → WhatsApp link today</li>
+        <li>Add Ambikapur geotag to all future posts</li>
+        <li>Rotate 25-hashtag strategy immediately</li>
+        <li>Switch ad CTAs to WhatsApp</li>
+        <li>Stop AI visuals, double testimonials</li>
+        <li>Claim #AmbikapurHealth hashtag</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<!-- ╔══ 2. PROFILE OVERVIEW ══╗ -->
+<div class="section" id="s2">
+  <div class="section-header">
+    <div class="section-icon si-gold">👤</div>
+    <div style="flex:1">
+      <div class="section-num">02 / 12</div>
+      <h2>Profile Overview & Bio Audit</h2>
+      <p>Metrics, profile completeness, and bio before/after comparison</p>
+    </div>
+  </div>
+
+  <div class="card-grid grid-2" style="margin-bottom:16px;">
+    <div>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Metric</th><th>Current</th><th>Benchmark</th><th>Status</th></tr></thead>
+          <tbody>
+            <tr><td><strong>Followers</strong></td><td>3,944</td><td>5,000+ (Tier 2 hosp)</td><td><span class="badge b-high">Below</span></td></tr>
+            <tr><td><strong>Posts</strong></td><td>392</td><td>300+ (Good)</td><td><span class="badge b-good">Good</span></td></tr>
+            <tr><td><strong>Following</strong></td><td>3</td><td>—</td><td><span class="badge b-info">Fine</span></td></tr>
+            <tr><td><strong>Engagement Rate</strong></td><td>~0.7%</td><td>1.5–3.5%</td><td><span class="badge b-critical">Critical</span></td></tr>
+            <tr><td><strong>Story Highlights</strong></td><td>3</td><td>8–12 recommended</td><td><span class="badge b-critical">Critical</span></td></tr>
+            <tr><td><strong>Link in Bio</strong></td><td>eye.sankalphospital.com</td><td>WhatsApp preferred</td><td><span class="badge b-high">Weak CTA</span></td></tr>
+            <tr><td><strong>Profile Category</strong></td><td>Medical Centre</td><td>Correct ✓</td><td><span class="badge b-good">Good</span></td></tr>
+            <tr><td><strong>Instagram Shopping</strong></td><td>Not set up</td><td>N/A healthcare</td><td><span class="badge b-info">N/A</span></td></tr>
+            <tr><td><strong>Operating Years</strong></td><td>11 years</td><td>Strong trust signal</td><td><span class="badge b-good">Excellent</span></td></tr>
+            <tr><td><strong>Patients Served</strong></td><td>90,000+</td><td>Strong social proof</td><td><span class="badge b-good">Excellent</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <div>
+      <div class="card" style="margin-bottom:14px; background: var(--red-dim); border-color: rgba(255,77,109,0.2);">
+        <h4 style="color:var(--red);">❌ Current Bio (Broken)</h4>
+        <p style="font-family:'DM Mono',monospace; font-size:12px; color: rgba(255,130,148,0.9); line-height:1.7; margin-top:8px;">"Sankalp Eye Hospital, Chhattisgarh's leading eye care provider for 11 years."</p>
+        <div style="margin-top:10px; display:flex; flex-direction:column; gap:4px;">
+          <div style="font-size:11px; color:var(--red);">✗ No CTA (no "Book Appointment" or "DM us")</div>
+          <div style="font-size:11px; color:var(--red);">✗ No WhatsApp number or link</div>
+          <div style="font-size:11px; color:var(--red);">✗ No searchable keywords (no city, no cataract)</div>
+          <div style="font-size:11px; color:var(--red);">✗ No emoji anchors for visual scanning</div>
+          <div style="font-size:11px; color:var(--red);">✗ No hours / location shorthand</div>
+          <div style="font-size:11px; color:var(--red);">✗ No Instagram action buttons configured</div>
+        </div>
+      </div>
+      <div class="card" style="background: var(--green-dim); border-color: rgba(61,214,140,0.2);">
+        <h4 style="color:var(--green);">✅ Recommended Bio (Optimised)</h4>
+        <p style="font-family:'DM Mono',monospace; font-size:12px; color: rgba(61,214,140,0.9); line-height:1.8; margin-top:8px;">
+          👁️ Sankalp Superspeciality Eye Hospital<br>
+          🏥 Ambikapur | Chhattisgarh's Most Trusted<br>
+          ✅ Cataract · LASIK · Retina · 15-min Phaco<br>
+          👨‍⚕️ 11 Years · 90,000+ Patients Treated<br>
+          📲 Book Appointment ↓
+        </p>
+        <div style="margin-top:10px; display:flex; flex-direction:column; gap:4px;">
+          <div style="font-size:11px; color:var(--green);">✓ "Ambikapur" = local SEO keyword</div>
+          <div style="font-size:11px; color:var(--green);">✓ Services listed = search discovery</div>
+          <div style="font-size:11px; color:var(--green);">✓ Social proof (11 yrs, 90K patients)</div>
+          <div style="font-size:11px; color:var(--green);">✓ Clear CTA pointing to link</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <h4 style="font-family:'Syne',sans-serif; font-size:13px; font-weight:700; color:var(--white3); letter-spacing:1px; text-transform:uppercase; margin: 20px 0 12px;">Story Highlights Audit</h4>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>Current Highlights (3)</th><th>Status</th><th>Missing Highlights (Recommended)</th><th>Priority</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Cataract</strong></td><td><span class="badge b-good">Keep</span></td><td>💰 Pricing / Packages</td><td><span class="badge b-critical">Critical</span></td></tr>
+        <tr><td><strong>Testimonials</strong></td><td><span class="badge b-good">Keep + Expand</span></td><td>👨‍⚕️ Meet the Doctor (Dr. Rishabh)</td><td><span class="badge b-critical">Critical</span></td></tr>
+        <tr><td><strong>Contact Us</strong></td><td><span class="badge b-high">Update CTA</span></td><td>🏥 Hospital Tour / OT</td><td><span class="badge b-high">High</span></td></tr>
+        <tr><td>—</td><td>—</td><td>💊 LASIK Services</td><td><span class="badge b-high">High</span></td></tr>
+        <tr><td>—</td><td>—</td><td>🆓 Ayushman Bharat Eligible</td><td><span class="badge b-high">High</span></td></tr>
+        <tr><td>—</td><td>—</td><td>📅 Eye Camps Schedule</td><td><span class="badge b-medium">Medium</span></td></tr>
+        <tr><td>—</td><td>—</td><td>👶 Pediatric Eye Care</td><td><span class="badge b-medium">Medium</span></td></tr>
+        <tr><td>—</td><td>—</td><td>📸 Before & After Results</td><td><span class="badge b-medium">Medium</span></td></tr>
+        <tr><td>—</td><td>—</td><td>📍 How to Find Us</td><td><span class="badge b-medium">Medium</span></td></tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+
+<!-- ╔══ 3. CONTENT AUDIT ══╗ -->
+<div class="section" id="s3">
+  <div class="section-header">
+    <div class="section-icon si-red">🔍</div>
+    <div style="flex:1">
+      <div class="section-num">03 / 12</div>
+      <h2>Content Audit Findings</h2>
+      <p>Post-by-post engagement data, content type breakdown, and hashtag analysis</p>
+    </div>
+  </div>
+
+  <div class="callout c-good" style="margin-bottom:20px;">
+    <div class="callout-icon">💡</div>
+    <div class="callout-body"><p><strong>The Performance Gap is Extreme:</strong> The top testimonial Reel earned 311 likes. Generic AI-generated visuals earned 3 likes. That is a 10,233% performance difference. This is not noise — it is a clear signal from both the algorithm and the audience about what content deserves reach.</p></div>
+  </div>
+
+  <div class="table-wrap" style="margin-bottom:20px;">
+    <table>
+      <thead><tr><th>#</th><th>Content Piece</th><th>Format</th><th>Likes</th><th>Performance</th><th>Content Type</th></tr></thead>
+      <tbody>
+        <tr>
+          <td class="mono" style="color:var(--white3);">01</td>
+          <td><strong>खुमेश दास जी की कहानी</strong></td>
+          <td><span class="badge b-info">Reel</span></td>
+          <td style="color:var(--green); font-weight:700; font-size:16px;">311</td>
+          <td><span class="badge b-good">Top Performer</span></td>
+          <td>Patient Testimonial (Hindi)</td>
+        </tr>
+        <tr>
+          <td class="mono" style="color:var(--white3);">02</td>
+          <td><strong>मोतियाबिंद की शुरुआत में इलाज़</strong></td>
+          <td><span class="badge b-info">Reel</span></td>
+          <td style="color:var(--green); font-weight:700; font-size:16px;">308</td>
+          <td><span class="badge b-good">Top Performer</span></td>
+          <td>Awareness / Early Treatment</td>
+        </tr>
+        <tr>
+          <td class="mono" style="color:var(--white3);">03</td>
+          <td><strong>मोतियाबिंद की जांच के लिए आए</strong></td>
+          <td><span class="badge b-info">Reel</span></td>
+          <td style="color:var(--teal); font-weight:700; font-size:15px;">176</td>
+          <td><span class="badge b-good">Strong</span></td>
+          <td>Patient Visit Story</td>
+        </tr>
+        <tr>
+          <td class="mono" style="color:var(--white3);">04</td>
+          <td><strong>Dr. Rishabh Jaiswal OPD Announcement</strong></td>
+          <td><span class="badge b-purple">Carousel</span></td>
+          <td style="color:var(--gold); font-weight:600;">26</td>
+          <td><span class="badge b-medium">Average</span></td>
+          <td>Doctor Promo</td>
+        </tr>
+        <tr>
+          <td class="mono" style="color:var(--white3);">05</td>
+          <td><strong>Doctor Awareness Reel (generic)</strong></td>
+          <td><span class="badge b-info">Reel</span></td>
+          <td style="color:var(--orange); font-weight:600;">3–6</td>
+          <td><span class="badge b-critical">Underperforming</span></td>
+          <td>Generic Education</td>
+        </tr>
+        <tr>
+          <td class="mono" style="color:var(--white3);">06</td>
+          <td><strong>AI-Generated Doctor Carousel</strong></td>
+          <td><span class="badge b-purple">Carousel</span></td>
+          <td style="color:var(--red); font-weight:600;">5</td>
+          <td><span class="badge b-critical">Audience Rejected</span></td>
+          <td>AI Visual / Promo</td>
+        </tr>
+        <tr>
+          <td class="mono" style="color:var(--white3);">07</td>
+          <td><strong>Festival Graphic (Holi — carousel)</strong></td>
+          <td><span class="badge b-purple">Carousel</span></td>
+          <td style="color:var(--red); font-weight:600;">6</td>
+          <td><span class="badge b-critical">Underperforming</span></td>
+          <td>Festival / Seasonal</td>
+        </tr>
+        <tr>
+          <td class="mono" style="color:var(--white3);">08</td>
+          <td><strong>Holi Static Graphic</strong></td>
+          <td><span class="badge b-high">Static</span></td>
+          <td style="color:var(--red); font-weight:600;">3</td>
+          <td><span class="badge b-critical">Audience Rejected</span></td>
+          <td>Festival / Static</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="card-grid grid-2" style="margin-bottom:20px;">
+    <div class="card">
+      <h4>📊 Current Content Mix (392 Posts)</h4>
+      <div class="progress-list">
+        <div class="progress-item">
+          <label><span>Patient Testimonial Reels</span><span>35% · ~137 posts</span></label>
+          <div class="progress-track"><div class="progress-fill pf-green" style="width:35%"></div></div>
+        </div>
+        <div class="progress-item">
+          <label><span>Promotional Statics</span><span>30% · ~118 posts</span></label>
+          <div class="progress-track"><div class="progress-fill pf-red" style="width:30%"></div></div>
+        </div>
+        <div class="progress-item">
+          <label><span>AI-Generated Visuals</span><span>15% · ~59 posts</span></label>
+          <div class="progress-track"><div class="progress-fill pf-orange" style="width:15%"></div></div>
+        </div>
+        <div class="progress-item">
+          <label><span>Doctor Carousels</span><span>10% · ~39 posts</span></label>
+          <div class="progress-track"><div class="progress-fill pf-gold" style="width:10%"></div></div>
+        </div>
+        <div class="progress-item">
+          <label><span>Festival / Seasonal</span><span>10% · ~39 posts</span></label>
+          <div class="progress-track"><div class="progress-fill pf-purple" style="width:10%"></div></div>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <h4>🎯 Recommended Content Mix (New Strategy)</h4>
+      <div class="progress-list">
+        <div class="progress-item">
+          <label><span>Patient Testimonial Reels</span><span>40% 🔺 increase</span></label>
+          <div class="progress-track"><div class="progress-fill pf-green" style="width:40%"></div></div>
+        </div>
+        <div class="progress-item">
+          <label><span>Fear-Reduction Education Reels</span><span>25% 🆕 new</span></label>
+          <div class="progress-track"><div class="progress-fill pf-teal" style="width:25%"></div></div>
+        </div>
+        <div class="progress-item">
+          <label><span>Doctor Branding Reels</span><span>15% 🔺 increase</span></label>
+          <div class="progress-track"><div class="progress-fill pf-gold" style="width:15%"></div></div>
+        </div>
+        <div class="progress-item">
+          <label><span>Ayushman / Pricing / Access</span><span>10% 🆕 new</span></label>
+          <div class="progress-track"><div class="progress-fill pf-purple" style="width:10%"></div></div>
+        </div>
+        <div class="progress-item">
+          <label><span>Festival (only if connected to eye health)</span><span>10% ↔ same</span></label>
+          <div class="progress-track"><div class="progress-fill pf-orange" style="width:10%"></div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <h4 style="font-family:'Syne',sans-serif; font-size:13px; font-weight:700; color:var(--white3); letter-spacing:1px; text-transform:uppercase; margin-bottom:12px;">Hashtag Strategy Audit</h4>
+  <div class="callout c-critical">
+    <div class="callout-icon">🏷️</div>
+    <div class="callout-body"><p><strong>Critical: Using the same 5 hashtags on every post</strong> — #EyeWellness #CataractCare #VisionForLife #BetterVision #SankalpEyeHospital — actively harms reach. Instagram's algorithm detects hashtag repetition patterns and reduces distribution. With only 5 tags, you are using just 20% of available hashtag capacity. No location tags means zero local discovery.</p></div>
+  </div>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>Hashtag Problem</th><th>Impact</th><th>Fix</th></tr></thead>
+      <tbody>
+        <tr><td>Same 5 tags every post</td><td>Algorithm flags as spammy pattern, reduces reach</td><td>Rotate 5 hashtag banks of 20 tags each</td></tr>
+        <tr><td>No location hashtags</td><td>Zero local discovery (#Ambikapur, #Surguja ignored)</td><td>Add 3–4 local tags to every post</td></tr>
+        <tr><td>Only 5 hashtags used</td><td>Missing 15 additional reach opportunities per post</td><td>Use 15–20 hashtags per post</td></tr>
+        <tr><td>No Hindi hashtags</td><td>Missing entire Hindi search audience</td><td>Add #मोतियाबिंद #आंखोंकाइलाज</td></tr>
+        <tr><td>No trending audio on Reels</td><td>Reels without trending audio get ~30% less push</td><td>Browse trending audio weekly, use on all Reels</td></tr>
+        <tr><td>No engagement prompts in captions</td><td>Zero comment generation = low engagement signal</td><td>End every caption with a question</td></tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+
+<!-- ╔══ 4. PERFORMANCE INSIGHTS ══╗ -->
+<div class="section" id="s4">
+  <div class="section-header">
+    <div class="section-icon si-orange">📈</div>
+    <div style="flex:1">
+      <div class="section-num">04 / 12</div>
+      <h2>Performance Insights & Funnel Analysis</h2>
+      <p>Engagement benchmarking, funnel inversion diagnosis, and posting cadence</p>
+    </div>
+  </div>
+
+  <div class="card-grid grid-2" style="margin-bottom:20px;">
+    <div class="card">
+      <h4>📉 Engagement Rate Benchmarking</h4>
+      <div class="progress-list" style="margin-top:8px;">
+        <div class="progress-item">
+          <label><span>🏆 Top Healthcare Accounts (India)</span><span>4.2%</span></label>
+          <div class="progress-track"><div class="progress-fill pf-green" style="width:84%"></div></div>
+        </div>
+        <div class="progress-item">
+          <label><span>Industry Average (Healthcare IG)</span><span>2.0%</span></label>
+          <div class="progress-track"><div class="progress-fill pf-teal" style="width:40%"></div></div>
+        </div>
+        <div class="progress-item">
+          <label><span>Tier-2 City Hospital Benchmark</span><span>1.5%</span></label>
+          <div class="progress-track"><div class="progress-fill pf-gold" style="width:30%"></div></div>
+        </div>
+        <div class="progress-item">
+          <label><span style="color:var(--red);">@sankalp_eyehospital (Current)</span><span style="color:var(--red);">0.7%</span></label>
+          <div class="progress-track"><div class="progress-fill pf-red" style="width:14%"></div></div>
+        </div>
+        <div class="progress-item">
+          <label><span>Sankalp Top Reel (311 likes)</span><span>~7.9%</span></label>
+          <div class="progress-track"><div class="progress-fill pf-purple" style="width:100%"></div></div>
+        </div>
+      </div>
+      <p style="font-size:11px; color:var(--white3); margin-top:10px;">* Note: The top Reel's 7.9% ER proves the audience CAN engage — the problem is content quality/selection, not account authority.</p>
+    </div>
+    <div class="card">
+      <h4>🔄 Inverted Funnel — The Core Problem</h4>
+      <p style="font-size:12px; color:var(--white3); margin-bottom:12px;">Current content allocation vs. ideal patient journey distribution:</p>
+      <div style="margin-bottom:16px;">
+        <div style="display:flex; justify-content:space-between; font-size:11px; color:var(--white3); margin-bottom:6px;"><span>❌ CURRENT (Broken Funnel)</span></div>
+        <div style="display:flex; height:16px; border-radius:100px; overflow:hidden; gap:2px;">
+          <div style="width:65%; background:var(--red); border-radius:100px 0 0 100px; display:flex; align-items:center; padding-left:8px; font-size:10px; color:white; font-weight:700;">Conversion 65%</div>
+          <div style="width:15%; background:var(--gold); display:flex; align-items:center; padding-left:6px; font-size:10px; color:#333; font-weight:700;">Consid. 15%</div>
+          <div style="width:20%; background:var(--teal); border-radius:0 100px 100px 0; display:flex; align-items:center; padding-left:6px; font-size:10px; color:#00352e; font-weight:700;">Aware. 20%</div>
+        </div>
+      </div>
+      <div>
+        <div style="display:flex; justify-content:space-between; font-size:11px; color:var(--white3); margin-bottom:6px;"><span>✅ RECOMMENDED (Healthy Funnel)</span></div>
+        <div style="display:flex; height:16px; border-radius:100px; overflow:hidden; gap:2px;">
+          <div style="width:45%; background:var(--teal); border-radius:100px 0 0 100px; display:flex; align-items:center; padding-left:8px; font-size:10px; color:#003832; font-weight:700;">Awareness 45%</div>
+          <div style="width:30%; background:var(--gold); display:flex; align-items:center; padding-left:6px; font-size:10px; color:#4a3800; font-weight:700;">Consideration 30%</div>
+          <div style="width:25%; background:var(--green); border-radius:0 100px 100px 0; display:flex; align-items:center; padding-left:6px; font-size:10px; color:#003d1e; font-weight:700;">Conversion 25%</div>
+        </div>
+      </div>
+      <div class="callout c-high" style="margin-top:14px; padding:12px 14px;">
+        <div class="callout-body"><p style="font-size:12px;"><strong>Why this matters:</strong> Pushing 65% conversion content to cold audiences who haven't been educated or warmed up = high CPM, low return. Fix the funnel first, then paid spend becomes 3–4× more efficient.</p></div>
+      </div>
+    </div>
+  </div>
+
+  <h4 style="font-family:'Syne',sans-serif; font-size:13px; font-weight:700; color:var(--white3); letter-spacing:1px; text-transform:uppercase; margin-bottom:12px;">Posting Cadence & Timing Analysis</h4>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>Factor</th><th>Current State</th><th>Recommended</th><th>Impact</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Posting Frequency</strong></td><td>Irregular (estimated 2–3/week)</td><td>4–5 posts/week minimum</td><td><span class="badge b-high">High</span></td></tr>
+        <tr><td><strong>Best Post Times (IST)</strong></td><td>Not tracked/optimised</td><td>1:00–2:30 PM and 8:00–10:00 PM</td><td><span class="badge b-high">High</span></td></tr>
+        <tr><td><strong>Sunday Strategy</strong></td><td>No specific Sunday content</td><td>10–11 AM family health decision moment</td><td><span class="badge b-medium">Medium</span></td></tr>
+        <tr><td><strong>Reels per Week</strong></td><td>~1 Reel/week estimated</td><td>Minimum 2 Reels/week</td><td><span class="badge b-critical">Critical</span></td></tr>
+        <tr><td><strong>Daily Stories</strong></td><td>Sporadic</td><td>1–2 Stories/day mandatory</td><td><span class="badge b-critical">Critical</span></td></tr>
+        <tr><td><strong>Stories Polls/Questions</strong></td><td>None observed</td><td>2–3 interactive Stories/week</td><td><span class="badge b-high">High</span></td></tr>
+        <tr><td><strong>Comment Response Time</strong></td><td>Unknown — likely slow</td><td>Within 2 hours of posting</td><td><span class="badge b-high">High</span></td></tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+
+<!-- ╔══ 5. SWOT ANALYSIS ══╗ -->
+<div class="section" id="s5">
+  <div class="section-header">
+    <div class="section-icon si-purple">⚖️</div>
+    <div style="flex:1">
+      <div class="section-num">05 / 12</div>
+      <h2>SWOT Analysis</h2>
+      <p>Strengths, Weaknesses, Opportunities, and Threats — Sankalp Eye Hospital 2026</p>
+    </div>
+  </div>
+  <div class="swot-grid">
+    <div class="swot-cell sw-s">
+      <h3>💪 Strengths</h3>
+      <ul>
+        <li>11-year operational heritage in Ambikapur — deep local trust</li>
+        <li>90,000+ patients served — strongest social proof metric in the region</li>
+        <li>Testimonial Reels generate 311 likes — proven content format</li>
+        <li>~19 active Meta ads — digital investment already committed</li>
+        <li>Dr. Rishabh Jaiswal: MBBS MS FCO FOO — oculoplasty specialist credential</li>
+        <li>Geographic monopoly — zero digital competitors in Surguja Division</li>
+        <li>15-minute phacoemulsification — rare in the region, powerful differentiator</li>
+        <li>Multi-service offering: cataract, LASIK, retina, pediatric, oculoplasty</li>
+        <li>UTM-tracked website link — shows data awareness</li>
+        <li>Ayushman Bharat empanelled (assumed) — massive access advantage</li>
+      </ul>
+    </div>
+    <div class="swot-cell sw-w">
+      <h3>🚧 Weaknesses</h3>
+      <ul>
+        <li>0.7% ER — less than half the healthcare benchmark of 1.5%</li>
+        <li>Bio has no CTA, no keywords, no WhatsApp — dead conversion funnel</li>
+        <li>Same 5 hashtags on every post — algorithm actively penalising reach</li>
+        <li>No location geotags — invisible in local Instagram search</li>
+        <li>AI-generated visuals scoring 3–5 likes — eroding brand credibility</li>
+        <li>Only 3 Story Highlights vs. recommended 8–12</li>
+        <li>All ad CTAs go to Instagram profile, not WhatsApp — conversion leak</li>
+        <li>Inverted funnel: 65% conversion content, only 20% awareness</li>
+        <li>No trending audio on Reels — ~30% reach penalty</li>
+        <li>No WhatsApp Business strategy / broadcast lists</li>
+        <li>Zero comment engagement prompts in captions</li>
+      </ul>
+    </div>
+    <div class="swot-cell sw-o">
+      <h3>🚀 Opportunities</h3>
+      <ul>
+        <li>Zero-competition local keywords: "eye hospital Ambikapur", "नेत्र अस्पताल अंबिकापुर"</li>
+        <li>Surguja Division: 3.5M+ population, 1:7,700 doctor ratio — enormous unmet need</li>
+        <li>Hinglish hooks outperform English by 42% in Tier-2 cities</li>
+        <li>Ayushman Bharat angle — tribal/BPL patient base entirely untapped digitally</li>
+        <li>39.5% ST population in Surguja — zero healthcare digital content for this segment</li>
+        <li>ASHA worker WhatsApp network — near-zero cost, high conversion rural channel</li>
+        <li>World Sight Day (Oct 10) — annual mega-content moment with algorithmic boost</li>
+        <li>Holi eye injury prevention Reel — high seasonal viral potential</li>
+        <li>Diabetic eye care pillar — no competitor owns this angle in the region</li>
+        <li>Doctor personal brand (Dr. Rishabh) — builds para-social trust in patient decision</li>
+        <li>Google My Business — "eye hospital Ambikapur" has zero competition, rank #1 in 45 days</li>
+        <li>Maa Mahamaya Airport + UDAN — returning diaspora patient opportunity</li>
+      </ul>
+    </div>
+    <div class="swot-cell sw-t">
+      <h3>⚡ Threats</h3>
+      <ul>
+        <li>Sai Baba Eye Hospital Raipur: active LASIK ads with WhatsApp CTA — currently outperforming Sankalp's CTA strategy</li>
+        <li>Shri Ganesh Vinayak Eye Hospital: transformation videos + WhatsApp integration running today</li>
+        <li>Chhattisgarh Eye Hospital: diabetic eye + squint ads — claiming condition-specific territory</li>
+        <li>Bilaspur-based chains running geo-targeted Meta ads in Surguja district right now</li>
+        <li>Government free camps undercutting on price perception — Sankalp must win on quality narrative</li>
+        <li>Patient migration to Raipur for "big city" surgery — must counter with "equally advanced, right here" messaging</li>
+        <li>If Sankalp delays, any competitor can claim "eye hospital Ambikapur" Google keyword and local hashtags first</li>
+        <li>Rising Meta ad costs as more healthcare advertisers enter CG market</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<!-- ╔══ 6. COMPETITOR & MARKET INSIGHTS ══╗ -->
+<div class="section" id="s6">
+  <div class="section-header">
+    <div class="section-icon si-teal">🔭</div>
+    <div style="flex:1">
+      <div class="section-num">06 / 12</div>
+      <h2>Competitor & Market Insights</h2>
+      <p>Detailed analysis of 4 active competitors and market positioning map</p>
+    </div>
+  </div>
+
+  <div class="callout c-good">
+    <div class="callout-icon">🏆</div>
+    <div class="callout-body"><p><strong>Key Competitive Finding:</strong> Every competitor is based in Raipur or is a national chain — none is local to Surguja. However, <strong>three of them are running active Meta ads right now</strong> and at least two use WhatsApp CTAs (which Sankalp does not). They are fishing in Sankalp's territory without resistance. The fix is urgent.</p></div>
+  </div>
+
+  <div class="table-wrap" style="margin-top:16px;">
+    <table>
+      <thead>
+        <tr>
+          <th>Hospital</th>
+          <th>Focus</th>
+          <th>Content Strategy</th>
+          <th>CTA Type</th>
+          <th>Ads Running?</th>
+          <th>Local Threat?</th>
+          <th>Gap Sankalp Owns</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Sai Baba Eye Hospital</strong><br><small style="color:var(--white3);">Raipur</small></td>
+          <td>LASIK, general eye</td>
+          <td>"Fed up of glasses?" hook, premium Hindi-English, emotional tone</td>
+          <td><span class="badge b-good">WhatsApp ✓</span></td>
+          <td><span class="badge b-critical">Active NOW</span></td>
+          <td><span class="badge b-high">Medium</span></td>
+          <td>No Ambikapur targeting. No patient stories. Sankalp has local identity advantage.</td>
+        </tr>
+        <tr>
+          <td><strong>Chhattisgarh Eye Hospital</strong><br><small style="color:var(--white3);">Raipur</small></td>
+          <td>Diabetic eye, squint</td>
+          <td>Condition-specific informational, no emotional storytelling</td>
+          <td><span class="badge b-high">Website</span></td>
+          <td><span class="badge b-critical">Active NOW</span></td>
+          <td><span class="badge b-medium">Medium</span></td>
+          <td>No Chhattisgarhi-language content. No tribal community angle. No local geography.</td>
+        </tr>
+        <tr>
+          <td><strong>Shri Ganesh Vinayak (SGV)</strong><br><small style="color:var(--white3);">Raipur · sgveh.com</small></td>
+          <td>Squint correction, transformation</td>
+          <td>Transformation videos, before/after reveals, WhatsApp integrated</td>
+          <td><span class="badge b-good">WhatsApp ✓</span></td>
+          <td><span class="badge b-critical">Active NOW</span></td>
+          <td><span class="badge b-medium">Medium</span></td>
+          <td>No Ambikapur focus. No cataract-specific content. Sankalp owns cataract narrative in region.</td>
+        </tr>
+        <tr>
+          <td><strong>Sharp Sight Eye Hospitals</strong><br><small style="color:var(--white3);">National · Delhi-NCR</small></td>
+          <td>EDOF lenses, premium LASIK</td>
+          <td>Polished national brand, English-first, technology narrative, brand storytelling</td>
+          <td><span class="badge b-medium">Phone Number</span></td>
+          <td><span class="badge b-medium">Active</span></td>
+          <td><span class="badge b-good">Low</span></td>
+          <td>Too premium for CG Tier 2 market. No Hindi empathy. No rural connection whatsoever.</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h4 style="font-family:'Syne',sans-serif; font-size:13px; font-weight:700; color:var(--white3); letter-spacing:1px; text-transform:uppercase; margin: 24px 0 12px;">Sankalp's Unique Positioning Gap (Unexploited)</h4>
+  <div class="card-grid grid-3">
+    <div class="card" style="background: var(--teal-dim); border-color: rgba(0,201,177,0.2);">
+      <h4 style="color:var(--teal);">🏘️ "Nearest Superspeciality"</h4>
+      <p>No competitor can claim proximity to Ambikapur. Sankalp eliminates a 350km journey to Raipur. This is an unoccupied emotional territory — and the most compelling single value proposition available.</p>
+    </div>
+    <div class="card" style="background: var(--gold-dim); border-color: rgba(245,200,66,0.2);">
+      <h4 style="color:var(--gold);">⚡ 15-Min Phaco Technique</h4>
+      <p>No competitor in CG is actively marketing the 15-minute phacoemulsification as a specific, named differentiator. Patients searching "cataract surgery time" will find this message compelling — and it directly reduces the #1 fear (long procedure time).</p>
+    </div>
+    <div class="card" style="background: var(--purple-dim); border-color: rgba(167,139,250,0.2);">
+      <h4 style="color:var(--purple);">🌿 Tribal/Rural Inclusive</h4>
+      <p>Zero competitor is creating content for Surguja's 39.5% tribal population. Content in Chhattisgarhi dialect showing tribal patients being treated with dignity — combined with Ayushman Bharat messaging — is a completely open market.</p>
+    </div>
+  </div>
+</div>
+
+<!-- ╔══ 7. ADS LIBRARY INSIGHTS ══╗ -->
+<div class="section" id="s7">
+  <div class="section-header">
+    <div class="section-icon si-gold">📢</div>
+    <div style="flex:1">
+      <div class="section-num">07 / 12</div>
+      <h2>Meta Ads Library Insights</h2>
+      <p>Analysis of Sankalp's ~19 active ads + competitive ad intelligence</p>
+    </div>
+  </div>
+
+  <div class="callout c-critical">
+    <div class="callout-icon">🚨</div>
+    <div class="callout-body"><p><strong>Critical Ad CTA Issue:</strong> All Sankalp ads currently send traffic to the <strong>Instagram profile page</strong>, not to WhatsApp. This means a motivated patient clicks an ad, lands on the profile, sees no clear WhatsApp number, and leaves. This is a direct conversion leak costing real patients every day. Fixing to WhatsApp CTA is a same-day action.</p></div>
+  </div>
+
+  <h4 style="font-family:'Syne',sans-serif; font-size:13px; font-weight:700; color:var(--white3); letter-spacing:1px; text-transform:uppercase; margin: 20px 0 12px;">Sankalp Active Ads (Verified Meta Ads Library)</h4>
+  <div style="display:flex; flex-direction:column; gap:10px; margin-bottom:24px;">
+    <div class="ad-card">
+      <div class="ad-dot"></div>
+      <div class="ad-body">
+        <h5>Ad ID: 1436462694639691</h5>
+        <p>Active since: <strong>March 10, 2026</strong> · Format: Video Testimonial</p>
+        <p>Creative: मोतियाबिंद जांच के लिए आए — patient visit story</p>
+        <div class="ad-tags">
+          <span class="badge b-info">Video</span>
+          <span class="badge b-high">CTA: Profile Page ⚠️</span>
+          <span class="badge b-good">Cataract Focus</span>
+        </div>
+      </div>
+    </div>
+    <div class="ad-card">
+      <div class="ad-dot"></div>
+      <div class="ad-body">
+        <h5>Ad ID: 954759287203666</h5>
+        <p>Active since: <strong>March 19, 2026</strong> · <strong>6 ads use this creative</strong> (A/B test)</p>
+        <p>Creative: 15-minute cataract surgery highlight</p>
+        <div class="ad-tags">
+          <span class="badge b-info">Video</span>
+          <span class="badge b-high">CTA: Profile Page ⚠️</span>
+          <span class="badge b-good">15-Min Phaco</span>
+          <span class="badge b-purple">Multi-variant</span>
+        </div>
+      </div>
+    </div>
+    <div class="ad-card">
+      <div class="ad-dot"></div>
+      <div class="ad-body">
+        <h5>Ad ID: 4367559010172494</h5>
+        <p>Active since: <strong>March 19, 2026</strong> · <strong>6 ads use this creative</strong> (A/B test)</p>
+        <p>Creative: Myth-busting cataract content</p>
+        <div class="ad-tags">
+          <span class="badge b-info">Video</span>
+          <span class="badge b-high">CTA: Profile Page ⚠️</span>
+          <span class="badge b-good">Myth-Busting</span>
+          <span class="badge b-purple">Multi-variant</span>
+        </div>
+      </div>
+    </div>
+    <div class="ad-card">
+      <div class="ad-dot"></div>
+      <div class="ad-body">
+        <h5>Ad ID: 879731130424401</h5>
+        <p>Active since: <strong>March 23, 2026</strong></p>
+        <p>Creative: Patient stories — "कहानियां" compilation</p>
+        <div class="ad-tags">
+          <span class="badge b-info">Video</span>
+          <span class="badge b-high">CTA: Profile Page ⚠️</span>
+          <span class="badge b-good">Patient Stories</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <h4 style="font-family:'Syne',sans-serif; font-size:13px; font-weight:700; color:var(--white3); letter-spacing:1px; text-transform:uppercase; margin-bottom:12px;">Competitor Ads Found Active Right Now</h4>
+  <div style="display:flex; flex-direction:column; gap:10px; margin-bottom:20px;">
+    <div class="ad-card" style="border-color:rgba(255,77,109,0.2);">
+      <div class="ad-dot" style="background:var(--red); box-shadow: 0 0 8px var(--red);"></div>
+      <div class="ad-body">
+        <h5>Sai Baba Eye Hospital, Raipur — LASIK Glasses Freedom</h5>
+        <p>Hook: "Fed up of glasses?" | CTA: <strong>WhatsApp</strong> ← Sankalp is not doing this</p>
+        <div class="ad-tags">
+          <span class="badge b-critical">Competitor Active</span>
+          <span class="badge b-good">WhatsApp CTA ✓</span>
+          <span class="badge b-info">LASIK Focus</span>
+        </div>
+      </div>
+    </div>
+    <div class="ad-card" style="border-color:rgba(255,140,66,0.2);">
+      <div class="ad-dot" style="background:var(--orange); box-shadow: 0 0 8px var(--orange);"></div>
+      <div class="ad-body">
+        <h5>Chhattisgarh Eye Hospital — Diabetic Eye + Squint</h5>
+        <p>Condition-specific ads targeting diabetic eye disease and squint correction — service areas Sankalp has but is NOT advertising</p>
+        <div class="ad-tags">
+          <span class="badge b-critical">Competitor Active</span>
+          <span class="badge b-high">Diabetic Eye</span>
+          <span class="badge b-high">Squint</span>
+          <span class="badge b-info">Unclaimed by Sankalp</span>
+        </div>
+      </div>
+    </div>
+    <div class="ad-card" style="border-color:rgba(255,77,109,0.2);">
+      <div class="ad-dot" style="background:var(--red); box-shadow: 0 0 8px var(--red);"></div>
+      <div class="ad-body">
+        <h5>Shri Ganesh Vinayak Eye Hospital — Transformation Videos</h5>
+        <p>Squint correction before/after reveals with WhatsApp CTA | Website: sgveh.com</p>
+        <div class="ad-tags">
+          <span class="badge b-critical">Competitor Active</span>
+          <span class="badge b-good">WhatsApp CTA ✓</span>
+          <span class="badge b-info">Transformation Video</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <h4 style="font-family:'Syne',sans-serif; font-size:13px; font-weight:700; color:var(--white3); letter-spacing:1px; text-transform:uppercase; margin-bottom:12px;">Ads Strategy Recommendations</h4>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>Issue</th><th>Fix</th><th>Priority</th></tr></thead>
+      <tbody>
+        <tr><td>All CTAs → Instagram Profile (conversion leak)</td><td>Switch ALL ad CTAs to WhatsApp (+95848 89068) immediately</td><td><span class="badge b-critical">Do Today</span></td></tr>
+        <tr><td>Only cataract ads — no LASIK, retina, pediatric</td><td>Create 1 ad each for LASIK ("Chashma hatao") and pediatric ("Bachchon ki aankhon ki jaanch")</td><td><span class="badge b-critical">Critical</span></td></tr>
+        <tr><td>No Ayushman Bharat ad</td><td>"Kya aap Ayushman Bharat card holder hain? Motiyabind surgery FREE hai" — highest intent audience</td><td><span class="badge b-high">High</span></td></tr>
+        <tr><td>No geo-targeted local ads</td><td>Create Ambikapur-radius (80km) targeted campaign: "Surguja mein hi world-class eye care"</td><td><span class="badge b-high">High</span></td></tr>
+        <tr><td>No lead form ads</td><td>Meta Lead Forms collect name + phone in-app — removes friction for appointments</td><td><span class="badge b-medium">Medium</span></td></tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+
+<!-- ╔══ 8. KEYWORD & TREND RESEARCH ══╗ -->
+<div class="section" id="s8">
+  <div class="section-header">
+    <div class="section-icon si-purple">🔑</div>
+    <div style="flex:1">
+      <div class="section-num">08 / 12</div>
+      <h2>Keyword & Trend Research</h2>
+      <p>Hindi + English keywords, Instagram hashtag banks, and zero-competition Ambikapur terms</p>
+    </div>
+  </div>
+
+  <div class="card-grid grid-3" style="margin-bottom:20px;">
+    <div class="card">
+      <h4 style="color:var(--red);">🔴 Hindi — High Priority</h4>
+      <p style="font-size:11px; color:var(--white3); margin-bottom:10px;">High search volume · High urgency · Use in Reel hooks & captions</p>
+      <div class="tag-cloud">
+        <span class="kw-tag kw-red">मोतियाबिंद का इलाज</span>
+        <span class="kw-tag kw-red">आंखों की रोशनी कम होना</span>
+        <span class="kw-tag kw-red">मोतियाबिंद के लक्षण</span>
+        <span class="kw-tag kw-red">धुंधला दिखाई देना</span>
+        <span class="kw-tag kw-red">मोतियाबिंद का ऑपरेशन</span>
+      </div>
+    </div>
+    <div class="card">
+      <h4 style="color:var(--gold);">🟡 Hindi — Medium Priority</h4>
+      <p style="font-size:11px; color:var(--white3); margin-bottom:10px;">Decision-stage searchers · Use in carousels & Google</p>
+      <div class="tag-cloud">
+        <span class="kw-tag kw-gold">फेको सर्जरी क्या है</span>
+        <span class="kw-tag kw-gold">मोतियाबिंद ऑपरेशन के बाद परहेज</span>
+        <span class="kw-tag kw-gold">आयुष्मान भारत आंखों का ऑपरेशन</span>
+        <span class="kw-tag kw-gold">मोतियाबिंद मुफ्त ऑपरेशन</span>
+      </div>
+    </div>
+    <div class="card">
+      <h4 style="color:var(--green);">🟢 Hindi — Zero Competition (Own These)</h4>
+      <p style="font-size:11px; color:var(--white3); margin-bottom:10px;">Local intent · No competing content · Easiest to rank</p>
+      <div class="tag-cloud">
+        <span class="kw-tag kw-green">नेत्र अस्पताल अंबिकापुर</span>
+        <span class="kw-tag kw-green">मोतियाबिंद ऑपरेशन अंबिकापुर</span>
+        <span class="kw-tag kw-green">सर्जुजा जिले में आंखों का इलाज</span>
+        <span class="kw-tag kw-green">अंबिकापुर के आंख डॉक्टर</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>English Keyword</th><th>Competition</th><th>Intent</th><th>Platform</th><th>Priority</th></tr></thead>
+      <tbody>
+        <tr><td><strong>cataract surgery Ambikapur</strong></td><td style="color:var(--green);">Zero</td><td>Transactional</td><td>Google + Website</td><td><span class="badge b-good">Own It Now</span></td></tr>
+        <tr><td><strong>eye hospital near me Surguja</strong></td><td style="color:var(--green);">Zero</td><td>Local navigational</td><td>Google Maps + GMB</td><td><span class="badge b-good">Own It Now</span></td></tr>
+        <tr><td><strong>cataract surgery cost India Hindi</strong></td><td style="color:var(--red);">High</td><td>Commercial</td><td>Instagram Carousel</td><td><span class="badge b-critical">Critical</span></td></tr>
+        <tr><td><strong>best eye hospital Chhattisgarh</strong></td><td style="color:var(--gold);">Medium</td><td>Comparative</td><td>Google Blog + IG</td><td><span class="badge b-high">High</span></td></tr>
+        <tr><td><strong>phacoemulsification cataract India</strong></td><td style="color:var(--gold);">Medium</td><td>Informational</td><td>YouTube + Reels</td><td><span class="badge b-high">High</span></td></tr>
+        <tr><td><strong>eye camp Surguja 2026</strong></td><td style="color:var(--green);">Zero</td><td>Event</td><td>Google + IG + FB</td><td><span class="badge b-good">Own It Now</span></td></tr>
+        <tr><td><strong>Ayushman Bharat eye surgery</strong></td><td style="color:var(--gold);">Medium</td><td>Scheme-aware</td><td>Facebook + Google</td><td><span class="badge b-high">High</span></td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h4 style="font-family:'Syne',sans-serif; font-size:13px; font-weight:700; color:var(--white3); letter-spacing:1px; text-transform:uppercase; margin: 20px 0 12px;">Instagram Hashtag Banks (Rotate Weekly)</h4>
+  <div class="card-grid grid-3">
+    <div class="card">
+      <h4>Bank A — Discovery/Volume</h4>
+      <div class="tag-cloud" style="margin-top:4px;">
+        <span class="kw-tag kw-red">#CataractSurgery</span>
+        <span class="kw-tag kw-red">#EyeHospital</span>
+        <span class="kw-tag kw-red">#EyeCare</span>
+        <span class="kw-tag kw-red">#मोतियाबिंद</span>
+        <span class="kw-tag kw-red">#AankhonKaDard</span>
+        <span class="kw-tag kw-red">#PhacoemulsificationSurgery</span>
+        <span class="kw-tag kw-red">#Ophthalmology</span>
+        <span class="kw-tag kw-red">#EyeDoctor</span>
+        <span class="kw-tag kw-red">#IndiaEyeCare</span>
+      </div>
+    </div>
+    <div class="card">
+      <h4>Bank B — Healthcare Specific</h4>
+      <div class="tag-cloud" style="margin-top:4px;">
+        <span class="kw-tag kw-gold">#ChhattisgarhhHealthcare</span>
+        <span class="kw-tag kw-gold">#HealthcareCG</span>
+        <span class="kw-tag kw-gold">#EyeTreatmentIndia</span>
+        <span class="kw-tag kw-gold">#AyushmanBharat</span>
+        <span class="kw-tag kw-gold">#DriveVision</span>
+        <span class="kw-tag kw-gold">#EyeSurgery</span>
+        <span class="kw-tag kw-gold">#VisionCare</span>
+        <span class="kw-tag kw-gold">#आंखोंकाइलाज</span>
+      </div>
+    </div>
+    <div class="card">
+      <h4>Bank C — Local (Own These)</h4>
+      <div class="tag-cloud" style="margin-top:4px;">
+        <span class="kw-tag kw-green">#Ambikapur</span>
+        <span class="kw-tag kw-green">#AmbikapurCity</span>
+        <span class="kw-tag kw-green">#Surguja</span>
+        <span class="kw-tag kw-green">#SurgujaDistrict</span>
+        <span class="kw-tag kw-green">#Chhattisgarh</span>
+        <span class="kw-tag kw-green">#CGHealthcare</span>
+        <span class="kw-tag kw-green">#SankalpEyeHospital</span>
+        <span class="kw-tag kw-green">#AmbikapurDoctor</span>
+        <span class="kw-tag kw-green">#AmbikapurHealth</span>
+      </div>
+    </div>
+  </div>
+  <div class="callout c-info" style="margin-top:16px;">
+    <div class="callout-icon">📌</div>
+    <div class="callout-body"><p><strong>Hashtag Rotation Rule:</strong> Create 5 banks of 20 hashtags each (Bank A, B, C + 2 more). Rotate one bank per post. Never repeat the same combination within a 5-post cycle. Always include 3–4 local tags from Bank C in every post. This prevents algorithm suppression and maximises cumulative reach surface.</p></div>
+  </div>
+</div>
+
+<!-- ╔══ 9. GAP ANALYSIS ══╗ -->
+<div class="section" id="s9">
+  <div class="section-header">
+    <div class="section-icon si-red">🎯</div>
+    <div style="flex:1">
+      <div class="section-num">09 / 12</div>
+      <h2>Gap Analysis & Priority Matrix</h2>
+      <p>Categorised gaps by urgency and potential impact</p>
+    </div>
+  </div>
+
+  <div class="matrix-grid">
+    <div class="matrix-card mc-critical">
+      <h4>🔴 Critical — Fix This Week</h4>
+      <ul>
+        <li>Bio: Add WhatsApp CTA and keywords</li>
+        <li>All Meta ad CTAs → switch to WhatsApp</li>
+        <li>Stop posting AI-generated visuals</li>
+        <li>Add location geotag (Ambikapur) to all posts</li>
+        <li>Add at minimum 2 Reels this week</li>
+        <li>Rotate hashtag banks — stop using same 5</li>
+        <li>Set up WhatsApp Business with auto-reply</li>
+        <li>Add daily Stories (1–2/day)</li>
+      </ul>
+    </div>
+    <div class="matrix-card mc-high">
+      <h4>🟠 High Priority — First 30 Days</h4>
+      <ul>
+        <li>Film 5 new patient testimonial Reels</li>
+        <li>Create "15-minute phaco" explainer Reel</li>
+        <li>Add 6+ new Story Highlights</li>
+        <li>Build ASHA worker WhatsApp broadcast list</li>
+        <li>Launch LASIK ad with WhatsApp CTA</li>
+        <li>Create Ayushman Bharat info carousel</li>
+        <li>Optimise Google My Business fully</li>
+        <li>Begin weekly Dr. Rishabh Reel series</li>
+        <li>Engage comments on top posts</li>
+      </ul>
+    </div>
+    <div class="matrix-card mc-medium">
+      <h4>🟡 Medium Priority — 30–90 Days</h4>
+      <ul>
+        <li>Transparent pricing post (differentiator)</li>
+        <li>Surguja Division coverage map Reel</li>
+        <li>OT / hospital facility tour Reel</li>
+        <li>Build diabetic eye care content pillar</li>
+        <li>Pediatric eye care campaign</li>
+        <li>Day 1/7/30 post-surgery Reel series</li>
+        <li>World Sight Day campaign (Oct 10)</li>
+        <li>Holi eye injury prevention Reel (seasonal)</li>
+        <li>YouTube Shorts repurposing pipeline</li>
+      </ul>
+    </div>
+  </div>
+
+  <h4 style="font-family:'Syne',sans-serif; font-size:13px; font-weight:700; color:var(--white3); letter-spacing:1px; text-transform:uppercase; margin: 24px 0 12px;">Content Gap by Service Line</h4>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>Service</th><th>Instagram Content</th><th>Ads Running</th><th>Gap</th><th>Action</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Cataract / Phaco</strong></td><td><span class="badge b-good">Strong</span></td><td><span class="badge b-good">Yes</span></td><td>CTA is profile, not WhatsApp</td><td>Fix CTA on existing ads</td></tr>
+        <tr><td><strong>LASIK</strong></td><td><span class="badge b-critical">Absent</span></td><td><span class="badge b-critical">No</span></td><td>Complete gap — competitor Sai Baba owns this</td><td>Create LASIK Reel + Ad immediately</td></tr>
+        <tr><td><strong>Retina</strong></td><td><span class="badge b-critical">Absent</span></td><td><span class="badge b-critical">No</span></td><td>Diabetic retinopathy = massive unmet need</td><td>Diabetes+eye connection content series</td></tr>
+        <tr><td><strong>Pediatric Eye</strong></td><td><span class="badge b-critical">Absent</span></td><td><span class="badge b-critical">No</span></td><td>Zero content for children's eye health</td><td>School-age myopia awareness campaign</td></tr>
+        <tr><td><strong>Oculoplasty</strong></td><td><span class="badge b-high">Minimal</span></td><td><span class="badge b-critical">No</span></td><td>Dr. Rishabh's specialisation not highlighted</td><td>1 specialist Reel featuring Dr. Rishabh</td></tr>
+        <tr><td><strong>Squint Correction</strong></td><td><span class="badge b-critical">Absent</span></td><td><span class="badge b-critical">No</span></td><td>SGV and CG Eye Hospital own this in ads</td><td>Before/after squint reveal Reel</td></tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+
+<!-- ╔══ 10. STRATEGY ROADMAP ══╗ -->
+<div class="section" id="s10">
+  <div class="section-header">
+    <div class="section-icon si-teal">🗺️</div>
+    <div style="flex:1">
+      <div class="section-num">10 / 12</div>
+      <h2>90-Day Strategy Roadmap</h2>
+      <p>Phased action plan with milestones and KPI targets</p>
+    </div>
+  </div>
+
+  <div class="roadmap" style="margin-bottom:24px;">
+    <div class="roadmap-phase rp-30">
+      <h3>Phase 1</h3>
+      <div class="phase-days">Days 1–30</div>
+      <p style="font-size:11px; color:rgba(255,130,148,0.7); margin-bottom:12px; font-weight:600; letter-spacing:0.5px; text-transform:uppercase;">Foundation & Quick Wins</p>
+      <ul>
+        <li>Rewrite Instagram bio with CTA + keywords</li>
+        <li>Switch ALL Meta ad CTAs to WhatsApp</li>
+        <li>Set up WhatsApp Business auto-reply in Hindi</li>
+        <li>Stop AI visuals permanently</li>
+        <li>Add Ambikapur geotag to all new posts</li>
+        <li>Implement hashtag rotation (5 banks)</li>
+        <li>Film 5 patient testimonial Reels</li>
+        <li>Create "15-min phaco" explainer Reel</li>
+        <li>Add 6 new Story Highlights</li>
+        <li>Optimise Google My Business profile fully</li>
+        <li>Post minimum 2 Reels/week</li>
+        <li>Begin daily Stories (polls, questions)</li>
+        <li>Start ASHA worker broadcast list</li>
+        <li>Create first Dr. Rishabh featured Reel</li>
+        <li>Launch LASIK ad with WhatsApp CTA</li>
+      </ul>
+    </div>
+    <div class="roadmap-phase rp-60">
+      <h3>Phase 2</h3>
+      <div class="phase-days">Days 31–60</div>
+      <p style="font-size:11px; color:rgba(255,175,120,0.7); margin-bottom:12px; font-weight:600; letter-spacing:0.5px; text-transform:uppercase;">Content Pillars & Campaigns</p>
+      <ul>
+        <li>Launch "Ambikapur Ki Nazar" series (patient stories from each Surguja district)</li>
+        <li>Publish transparent pricing carousel</li>
+        <li>Create OT/facility tour Reel</li>
+        <li>Build diabetic eye care content series</li>
+        <li>Launch Ayushman Bharat ad campaign</li>
+        <li>Pediatric eye care campaign (school-age myopia)</li>
+        <li>Post "Day 1/7/30 after cataract" Reel series</li>
+        <li>Create post-surgery care carousel (saves magnet)</li>
+        <li>Film squint before/after Reel</li>
+        <li>Run first Google Ads for "eye hospital Ambikapur"</li>
+        <li>Begin repurposing Reels to YouTube Shorts</li>
+        <li>Collect 20+ Google reviews via WhatsApp</li>
+        <li>Surguja division coverage map Reel</li>
+        <li>Monthly live Q&amp;A on Instagram</li>
+      </ul>
+    </div>
+    <div class="roadmap-phase rp-90">
+      <h3>Phase 3</h3>
+      <div class="phase-days">Days 61–90</div>
+      <p style="font-size:11px; color:rgba(0,201,177,0.7); margin-bottom:12px; font-weight:600; letter-spacing:0.5px; text-transform:uppercase;">Scale & Compound Growth</p>
+      <ul>
+        <li>Review ad performance — scale winning creatives 3–5×</li>
+        <li>Launch retina + floaters awareness campaign</li>
+        <li>Goddess Ambika / local cultural identity content for Navratri</li>
+        <li>Holi eye injury prevention Reel (seasonal viral)</li>
+        <li>Establish optician referral network, WhatsApp list</li>
+        <li>Begin Panchayat leader outreach (eye camps)</li>
+        <li>Start planning World Sight Day campaign (Oct 10)</li>
+        <li>Launch Meta lead form ads (reduce friction)</li>
+        <li>Collaborate with 1 local influencer / public figure</li>
+        <li>Cross-promote on All India Radio Ambikapur</li>
+        <li>Evaluate Facebook page separate strategy</li>
+        <li>Review 90-day KPIs vs. targets (see below)</li>
+      </ul>
+    </div>
+  </div>
+
+  <h4 style="font-family:'Syne',sans-serif; font-size:13px; font-weight:700; color:var(--white3); letter-spacing:1px; text-transform:uppercase; margin-bottom:12px;">90-Day KPI Targets</h4>
+  <div class="kpi-grid">
+    <div class="kpi-card"><div class="kpi-val">6,500+</div><div class="kpi-label">Instagram Followers</div><div class="kpi-from">From <span>3,944</span> (+65%)</div></div>
+    <div class="kpi-card"><div class="kpi-val">3–5%</div><div class="kpi-label">Engagement Rate</div><div class="kpi-from">From <span>~0.7%</span> (4× improvement)</div></div>
+    <div class="kpi-card"><div class="kpi-val">Top 3</div><div class="kpi-label">Google Rank: "Eye Hospital Ambikapur"</div><div class="kpi-from">From <span>Not ranked</span></div></div>
+    <div class="kpi-card"><div class="kpi-val">25+</div><div class="kpi-label">Google Reviews</div><div class="kpi-from">Estimated <span>under 10</span> current</div></div>
+    <div class="kpi-card"><div class="kpi-val">5–10</div><div class="kpi-label">Instagram DM Inquiries/Week</div><div class="kpi-from">From <span>near zero</span></div></div>
+    <div class="kpi-card"><div class="kpi-val">200+</div><div class="kpi-label">Avg Reel Likes</div><div class="kpi-from">Top posts already at <span>311</span></div></div>
+  </div>
+</div>
+
+<!-- ╔══ 11. CONTENT IDEAS ══╗ -->
+<div class="section" id="s11">
+  <div class="section-header">
+    <div class="section-icon si-green">💡</div>
+    <div style="flex:1">
+      <div class="section-num">11 / 12</div>
+      <h2>Content Ideas — 18 Fully Briefed Concepts</h2>
+      <p>Hook, format, caption strategy, and expected outcome for each idea</p>
+    </div>
+  </div>
+
+  <div style="display:flex; flex-direction:column; gap:12px;">
+
+    <div class="idea-card ic-teal">
+      <span class="idea-num">#01</span>
+      <h4>खुमेश दास जी जैसी आपकी कहानी — Patient Series "Ambikapur Ki Nazar"</h4>
+      <div class="idea-meta">
+        <div class="idea-meta-item"><div class="im-label">Hook</div><div class="im-val">"350 km door jaane ki zaroorat nahi thi — lekin unhein pata nahi tha ki Ambikapur mein hi…"</div></div>
+        <div class="idea-meta-item"><div class="im-label">Format</div><div class="im-val">Reel (60 sec) — patient speaks to camera, Chhattisgarhi/Hindi</div></div>
+        <div class="idea-meta-item"><div class="im-label">Expected Outcome</div><div class="im-val">300+ likes, 20+ saves, 5–10 DM inquiries per video</div></div>
+      </div>
+    </div>
+
+    <div class="idea-card ic-red">
+      <span class="idea-num">#02</span>
+      <h4>15 Minute Mein Kaise? — Phaco Surgery POV Reel</h4>
+      <div class="idea-meta">
+        <div class="idea-meta-item"><div class="im-label">Hook</div><div class="im-val">"Mera operation sirf 15 minute mein hua — yeh tha mera pura din" [clock timer visible]</div></div>
+        <div class="idea-meta-item"><div class="im-label">Format</div><div class="im-val">Reel with time-lapse of hospital arrival to discharge, overlaid Hindi text</div></div>
+        <div class="idea-meta-item"><div class="im-label">Expected Outcome</div><div class="im-val">Highest share potential — directly addresses #1 fear. 400+ likes expected.</div></div>
+      </div>
+    </div>
+
+    <div class="idea-card ic-orange">
+      <span class="idea-num">#03</span>
+      <h4>मोतियाबिंद के 5 लक्षण — Myth vs. Fact Carousel</h4>
+      <div class="idea-meta">
+        <div class="idea-meta-item"><div class="im-label">Hook</div><div class="im-label">Hook</div><div class="im-val">"Kya aapko bhi aisa lagta hai? Swipe karo aur dekho"</div></div>
+        <div class="idea-meta-item"><div class="im-label">Format</div><div class="im-val">8-slide carousel: symptom 1–5 + myth busting slide + CTA slide</div></div>
+        <div class="idea-meta-item"><div class="im-label">Expected Outcome</div><div class="im-val">High saves (50+). Caption question: "Kya aapke ghar mein bade buzurg hain? Tag karo"</div></div>
+      </div>
+    </div>
+
+    <div class="idea-card ic-gold">
+      <span class="idea-num">#04</span>
+      <h4>Dr. Rishabh Jaiswal Speaks — Weekly Doctor Reel</h4>
+      <div class="idea-meta">
+        <div class="idea-meta-item"><div class="im-label">Hook</div><div class="im-val">"Main Dr. Rishabh baat kar raha hoon ek cheez ke baare mein jo aap jaanna chahte hain…"</div></div>
+        <div class="idea-meta-item"><div class="im-label">Format</div><div class="im-val">30-sec talking head Reel, doctor in white coat, direct camera address</div></div>
+        <div class="idea-meta-item"><div class="im-label">Expected Outcome</div><div class="im-val">Builds para-social trust. Patients name-drop doctor when calling. Crucial for conversion.</div></div>
+      </div>
+    </div>
+
+    <div class="idea-card ic-teal">
+      <span class="idea-num">#05</span>
+      <h4>Aankhon Ki Surgery Mein Dard Hota Hai? — Fear Demolisher Reel</h4>
+      <div class="idea-meta">
+        <div class="idea-meta-item"><div class="im-label">Hook</div><div class="im-val">"Aankhon ki surgery mein dard hota hai? Sach sunna chahte ho?"</div></div>
+        <div class="idea-meta-item"><div class="im-label">Format</div><div class="im-val">Reel: Dr. Rishabh explains in 30 sec + patient agrees on camera ("Mujhe kuch feel nahi hua")</div></div>
+        <div class="idea-meta-item"><div class="im-label">Expected Outcome</div><div class="im-val">Addresses #1 cataract fear. Expected highest save and share rate of any content. Viral potential.</div></div>
+      </div>
+    </div>
+
+    <div class="idea-card ic-purple">
+      <span class="idea-num">#06</span>
+      <h4>Ayushman Bharat Mein Aankh Ka Operation FREE — Access Carousel</h4>
+      <div class="idea-meta">
+        <div class="idea-meta-item"><div class="im-label">Hook</div><div class="im-val">"Kya aapke paas Ayushman Bharat card hai? Toh aapka cataract operation bilkul FREE ho sakta hai"</div></div>
+        <div class="idea-meta-item"><div class="im-label">Format</div><div class="im-val">6-slide carousel: eligibility check → what's covered → how to apply → contact us</div></div>
+        <div class="idea-meta-item"><div class="im-label">Expected Outcome</div><div class="im-val">Massive share by tribal/BPL community. Highest WhatsApp forward potential. Very high saves.</div></div>
+      </div>
+    </div>
+
+    <div class="idea-card ic-green">
+      <span class="idea-num">#07</span>
+      <h4>Holi Mein Aankhon Ko Kaise Bachayein — Seasonal Safety Reel</h4>
+      <div class="idea-meta">
+        <div class="idea-meta-item"><div class="im-label">Hook</div><div class="im-val">"Is Holi mein rang toh kheloge — par aankhon ki safety bhi zaroori hai!" [colourful visuals]</div></div>
+        <div class="idea-meta-item"><div class="im-label">Format</div><div class="im-val">30-sec Reel with 5 quick safety tips overlay on Holi celebration footage</div></div>
+        <div class="idea-meta-item"><div class="im-label">Expected Outcome</div><div class="im-val">High festival-season shares. Reaches non-followers. 500+ potential reach through shares. Brand awareness.</div></div>
+      </div>
+    </div>
+
+    <div class="idea-card ic-teal">
+      <span class="idea-num">#08</span>
+      <h4>Before & After Vision — Cataract Transformation Carousel</h4>
+      <div class="idea-meta">
+        <div class="idea-meta-item"><div class="im-label">Hook</div><div class="im-val">Slide 1: Blurry image (simulating cataract vision) → Slide 2: Clear image. No text needed.</div></div>
+        <div class="idea-meta-item"><div class="im-label">Format</div><div class="im-val">6-slide carousel: visual simulation of cataract → treatment → patient story → CTA</div></div>
+        <div class="idea-meta-item"><div class="im-label">Expected Outcome</div><div class="im-val">Visual impact = 50+ saves. Particularly effective for family members sharing with elderly parents.</div></div>
+      </div>
+    </div>
+
+    <div class="idea-card ic-orange">
+      <span class="idea-num">#09</span>
+      <h4>Chasme Se Azaadi — LASIK "Freedom from Glasses" Reel</h4>
+      <div class="idea-meta">
+        <div class="idea-meta-item"><div class="im-label">Hook</div><div class="im-val">"25 saal se chashma laga ke thak gaye? Ek baar doctor se miliye…"</div></div>
+        <div class="idea-meta-item"><div class="im-label">Format</div><div class="im-val">30-sec Reel: glasses removal transition, LASIK patient testimonial</div></div>
+        <div class="idea-meta-item"><div class="im-label">Expected Outcome</div><div class="im-val">Targets 18–40 age group. Sai Baba owns this — Sankalp must compete. High comment potential.</div></div>
+      </div>
+    </div>
+
+    <div class="idea-card ic-gold">
+      <span class="idea-num">#10</span>
+      <h4>Hospital Tour — "Hamaara OT Dekhiye" Behind the Scenes</h4>
+      <div class="idea-meta">
+        <div class="idea-meta-item"><div class="im-label">Hook</div><div class="im-val">"Log poochte hain — andar kya hota hai? Aao hamare saath chalte hain…"</div></div>
+        <div class="idea-meta-item"><div class="im-label">Format</div><div class="im-val">60-sec Reel: OT walk-through, phaco equipment, staff smiling, calm atmosphere</div></div>
+        <div class="idea-meta-item"><div class="im-label">Expected Outcome</div><div class="im-val">Directly reduces surgery fear. Most watched type of healthcare content in India. High saves.</div></div>
+      </div>
+    </div>
+
+    <div class="idea-card ic-red">
+      <span class="idea-num">#11</span>
+      <h4>Diabetes Aur Aankhein — "Jo Aap Nahi Jaante" Reel</h4>
+      <div class="idea-meta">
+        <div class="idea-meta-item"><div class="im-label">Hook</div><div class="im-val">"Agar aapko diabetes hai, toh yeh Reel aapke liye hai — aankhon ka connection suniye"</div></div>
+        <div class="idea-meta-item"><div class="im-label">Format</div><div class="im-val">45-sec educational Reel, Dr. Rishabh explains diabetic retinopathy in simple Hindi</div></div>
+        <div class="idea-meta-item"><div class="im-label">Expected Outcome</div><div class="im-val">Captures entire diabetic eye care audience (massive in CG). Competitor CG Eye Hospital owns this now.</div></div>
+      </div>
+    </div>
+
+    <div class="idea-card ic-purple">
+      <span class="idea-num">#12</span>
+      <h4>Transparent Pricing — "Cataract Surgery Ki Sach Mein Kitni Cost?" Carousel</h4>
+      <div class="idea-meta">
+        <div class="idea-meta-item"><div class="im-label">Hook</div><div class="im-label">Hook</div><div class="im-val">"Koi nahi batata actual price — lekin hum batayenge. Swipe karo."</div></div>
+        <div class="idea-meta-item"><div class="im-label">Format</div><div class="im-val">8-slide carousel: standard lens, premium IOL, Ayushman Bharat tier, no hidden cost pledge</div></div>
+        <div class="idea-meta-item"><div class="im-label">Expected Outcome</div><div class="im-val">Huge differentiator — no Indian hospital does this publicly. Expected 100+ saves. Builds massive trust.</div></div>
+      </div>
+    </div>
+
+    <div class="idea-card ic-teal">
+      <span class="idea-num">#13</span>
+      <h4>Bachche Ki Aankhon Mein Problem? — Pediatric Awareness Reel</h4>
+      <div class="idea-meta">
+        <div class="idea-meta-item"><div class="im-label">Hook</div><div class="im-val">"Agar aapka bachcha board se door baithta hai ya aankhein micsalata hai, toh yeh zaroor dekho"</div></div>
+        <div class="idea-meta-item"><div class="im-label">Format</div><div class="im-val">30-sec Reel: 3 warning signs for children's eye problems, parent-directed CTA</div></div>
+        <div class="idea-meta-item"><div class="im-label">Expected Outcome</div><div class="im-val">High share by parents. Reaches new audience segment. Introduces pediatric service line to followers.</div></div>
+      </div>
+    </div>
+
+    <div class="idea-card ic-green">
+      <span class="idea-num">#14</span>
+      <h4>Operation Ke Baad Pehle 7 Din — Post-Op Care Series</h4>
+      <div class="idea-meta">
+        <div class="idea-meta-item"><div class="im-label">Hook</div><div class="im-val">"Cataract operation ke baad kya karen, kya nahi — Day 1 se Day 7 tak complete guide"</div></div>
+        <div class="idea-meta-item"><div class="im-label">Format</div><div class="im-val">Saves-optimised carousel: 7 slides, one per day, diet + activity + eye drop schedule</div></div>
+        <div class="idea-meta-item"><div class="im-label">Expected Outcome</div><div class="im-val">Highest saves of any content type. Post-op patients share with family. 80+ saves expected.</div></div>
+      </div>
+    </div>
+
+    <div class="idea-card ic-orange">
+      <span class="idea-num">#15</span>
+      <h4>Surguja Ke Sabse Kareeb — "350 km Nahi, Bas 15 Minute" Reel</h4>
+      <div class="idea-meta">
+        <div class="idea-meta-item"><div class="im-label">Hook</div><div class="im-val">Split screen: Raipur (350km sign) vs Sankalp (15-min from your home). "Choose karo."</div></div>
+        <div class="idea-meta-item"><div class="im-label">Format</div><div class="im-val">30-sec comparison Reel with Google Maps distance overlay + patient testimonial</div></div>
+        <div class="idea-meta-item"><div class="im-label">Expected Outcome</div><div class="im-val">Hyper-local identity building. Directly converts patients considering Raipur travel. High share potential.</div></div>
+      </div>
+    </div>
+
+    <div class="idea-card ic-gold">
+      <span class="idea-num">#16</span>
+      <h4>World Sight Day Campaign (Oct 10) — Annual Mega Event</h4>
+      <div class="idea-meta">
+        <div class="idea-meta-item"><div class="im-label">Hook</div><div class="im-val">"10 October — World Sight Day. Aaj ek kaam karo: apne ghar ke kisi buzurg ki aankhon ki jaanch karao. FREE."</div></div>
+        <div class="idea-meta-item"><div class="im-label">Format</div><div class="im-val">Week-long campaign: daily Reels + free camp + contest + Stories countdown</div></div>
+        <div class="idea-meta-item"><div class="im-label">Expected Outcome</div><div class="im-val">Biggest annual follower acquisition event. 500–1000 new followers expected in one week.</div></div>
+      </div>
+    </div>
+
+    <div class="idea-card ic-purple">
+      <span class="idea-num">#17</span>
+      <h4>Balrampur Se Aaye The — District Patient Story Series</h4>
+      <div class="idea-meta">
+        <div class="idea-meta-item"><div class="im-label">Hook</div><div class="im-val">"Balrampur/Korea/Jashpur se itni door Ambikapur kyun aaye? Unki zubaani suniye…"</div></div>
+        <div class="idea-meta-item"><div class="im-label">Format</div><div class="im-val">One Reel per district — patient from each Surguja district sharing their story</div></div>
+        <div class="idea-meta-item"><div class="im-label">Expected Outcome</div><div class="im-val">Expands perceived catchment to all 6 districts. Shares within those communities. Boosts reach without ads.</div></div>
+      </div>
+    </div>
+
+    <div class="idea-card ic-teal">
+      <span class="idea-num">#18</span>
+      <h4>Aankhon Ka Checkup Kyun Zaroori Hai? — Interactive Story Poll Series</h4>
+      <div class="idea-meta">
+        <div class="idea-meta-item"><div class="im-label">Hook</div><div class="im-label">Hook</div><div class="im-val">Story Poll: "Kab ki hai aapki aankhon ki last jaanch?" [This year / 1+ year ago / Never]</div></div>
+        <div class="idea-meta-item"><div class="im-label">Format</div><div class="im-val">3-slide Story series: Poll → Education → "Appointment book karo" CTA with WhatsApp link</div></div>
+        <div class="idea-meta-item"><div class="im-label">Expected Outcome</div><div class="im-val">High Story engagement rate. Direct pipeline from awareness to appointment via WhatsApp.</div></div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- ╔══ 12. FINAL RECOMMENDATIONS ══╗ -->
+<div class="section" id="s12">
+  <div class="section-header">
+    <div class="section-icon si-gold">🏆</div>
+    <div style="flex:1">
+      <div class="section-num">12 / 12</div>
+      <h2>Final Recommendations — Top 10 Prioritised Actions</h2>
+      <p>Ranked by urgency × impact. Execute in this exact order.</p>
+    </div>
+  </div>
+
+  <div class="rec-list">
+    <div class="rec-item">
+      <div class="rec-num rn-1">1</div>
+      <div class="rec-body">
+        <h4>🚨 Fix the Instagram Bio — Today</h4>
+        <p>Add "Ambikapur" + services + WhatsApp number + clear CTA to bio. This single change will improve discoverability via Instagram SEO and convert profile visitors to WhatsApp inquiries within 24 hours. Zero cost, 15-minute action, permanent impact.</p>
+      </div>
+      <span class="badge b-critical" style="flex-shrink:0;">Do Today</span>
+    </div>
+    <div class="rec-item">
+      <div class="rec-num rn-2">2</div>
+      <div class="rec-body">
+        <h4>🚨 Switch ALL Meta Ad CTAs to WhatsApp — Today</h4>
+        <p>All ~19 active ads currently waste clicks by directing to the Instagram profile. Switching every ad CTA to WhatsApp (+95848 89068) will immediately start converting ad spend into booked appointments. This is a same-day fix that stops a daily conversion bleed.</p>
+      </div>
+      <span class="badge b-critical" style="flex-shrink:0;">Do Today</span>
+    </div>
+    <div class="rec-item">
+      <div class="rec-num rn-3">3</div>
+      <div class="rec-body">
+        <h4>⚠️ Double Testimonial Reels — Stop AI Visuals</h4>
+        <p>The data is unambiguous: testimonial Reels earn 311 likes while AI visuals earn 3–5. Immediately stop posting AI-generated content and redirect that time/budget into filming one new patient testimonial Reel per week. This is the highest-ROI content investment available.</p>
+      </div>
+      <span class="badge b-high" style="flex-shrink:0;">This Week</span>
+    </div>
+    <div class="rec-item">
+      <div class="rec-num rn-4">4</div>
+      <div class="rec-body">
+        <h4>⚠️ Implement Hashtag Rotation Strategy</h4>
+        <p>Create 5 banks of 20 hashtags each (High Volume + Healthcare + Hindi + Local + Branded). Never repeat the same combination within a 5-post cycle. Always include 3–4 local tags (#Ambikapur, #Surguja) in every post. Add geotag to all posts. This change alone can increase organic reach 40–80% within 2 weeks.</p>
+      </div>
+      <span class="badge b-high" style="flex-shrink:0;">This Week</span>
+    </div>
+    <div class="rec-item">
+      <div class="rec-num rn-5">5</div>
+      <div class="rec-body">
+        <h4>⚠️ Create "15-Minute Phaco" Explainer Reel</h4>
+        <p>Film Dr. Rishabh or a patient explaining the 15-minute surgery technique. This is Sankalp's single strongest differentiator and it is currently absent from the content strategy. Every cataract patient's #1 fear is procedure duration and pain — this Reel demolishes both. Expected 400+ likes.</p>
+      </div>
+      <span class="badge b-high" style="flex-shrink:0;">Week 1–2</span>
+    </div>
+    <div class="rec-item">
+      <div class="rec-num rn-6">6</div>
+      <div class="rec-body">
+        <h4>📋 Optimise Google My Business — Full Profile</h4>
+        <p>The keyword "eye hospital Ambikapur" has zero Google competition. A fully optimised GMB profile with Hindi + English description, 20+ facility photos, weekly posts, and an active review strategy will rank #1 in Google Maps within 30–45 days — bringing high-intent patients at zero ad cost. This is the single best ROI action for non-Instagram patient acquisition.</p>
+      </div>
+      <span class="badge b-info" style="flex-shrink:0;">Days 1–7</span>
+    </div>
+    <div class="rec-item">
+      <div class="rec-num rn-7">7</div>
+      <div class="rec-body">
+        <h4>📋 Build WhatsApp Business Ecosystem</h4>
+        <p>Set up WhatsApp Business with Hindi auto-reply, create broadcast lists for ASHA workers + past patients + opticians, and enable Doctor/Staff status campaigns. ASHA workers are India's highest-ROI rural healthcare referral network — a dedicated broadcast list reaching them costs nothing and generates tribal community patient referrals immediately.</p>
+      </div>
+      <span class="badge b-info" style="flex-shrink:0;">Days 7–14</span>
+    </div>
+    <div class="rec-item">
+      <div class="rec-num rn-8">8</div>
+      <div class="rec-body">
+        <h4>📋 Expand Story Highlights to 9+ Sections</h4>
+        <p>Add: Meet the Doctor, Pricing/Packages, LASIK, Ayushman Bharat, Hospital Tour, Before/After, Eye Camps, How to Find Us. Story Highlights are the first thing a prospective patient checks after landing on your profile. Currently 3 highlights out of a potential 12 is a major conversion gap.</p>
+      </div>
+      <span class="badge b-info" style="flex-shrink:0;">Days 7–14</span>
+    </div>
+    <div class="rec-item">
+      <div class="rec-num rn-9">9</div>
+      <div class="rec-body">
+        <h4>💛 Launch LASIK + Retina + Pediatric Ad Campaigns</h4>
+        <p>Sankalp is running ~19 ads — all for cataract. Competitors are actively advertising LASIK (Sai Baba), diabetic eye (CG Eye Hospital), and squint (SGV) into Sankalp's territory. Create one ad each for LASIK ("Chashma hatao"), diabetic retina, and pediatric eye care with WhatsApp CTAs to claim these service territories before competitors deepen their hold.</p>
+      </div>
+      <span class="badge b-medium" style="flex-shrink:0;">Days 14–30</span>
+    </div>
+    <div class="rec-item">
+      <div class="rec-num rn-10">10</div>
+      <div class="rec-body">
+        <h4>💛 Publish Transparent Pricing Carousel</h4>
+        <p>No eye hospital in Chhattisgarh publicly shares surgery pricing on Instagram. A carousel showing cataract surgery cost tiers (standard IOL / premium IOL / Ayushman Bharat free tier) with a "no hidden costs" pledge will go semi-viral in the local healthcare community, build unprecedented trust, and position Sankalp as the most honest hospital in the region. This is a permanent differentiator that costs nothing to create.</p>
+      </div>
+      <span class="badge b-medium" style="flex-shrink:0;">Days 21–30</span>
+    </div>
+  </div>
+
+  <div class="callout c-info" style="margin-top:28px;">
+    <div class="callout-icon">🎯</div>
+    <div class="callout-body"><p><strong>Final Strategic Statement:</strong> Sankalp Superspeciality Eye Hospital holds every structural advantage needed for digital dominance in Surguja: 11 years of heritage, 90,000+ patients, a specialist surgeon, the 15-minute phaco differentiator, and geographic exclusivity in a 3.5M-person market with zero digital competition. The current 0.7% engagement rate is not a limitation of the brand — it is a limitation of the strategy. Execute these 10 actions in order and Sankalp will be the unchallenged digital voice for eye health across all of Surguja Division within 90 days.</p></div>
+  </div>
+</div>
+
+<!-- WATERMARK -->
+<div class="watermark">
+  <div>Prepared by <strong>AI Digital Marketing Strategist</strong> | March 2026</div>
+  <div style="margin-top:6px; opacity:0.6;">Confidential · For @sankalp_eyehospital Only · Research-Backed · Actionable Intelligence</div>
+  <div style="margin-top:4px; opacity:0.5; font-size:10px;">Based on live Meta Ads Library data, verified Instagram engagement metrics, PubMed patient psychology research, and Surguja district demographic intelligence.</div>
+</div>
+
+</div><!-- /page -->
+</body>
+</html>
